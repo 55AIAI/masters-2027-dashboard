@@ -9,17 +9,17 @@
       "track": "Computer Science",
       "degree": "MSc",
       "priority": "P1",
-      "status": "Researching",
+      "status": "Submitted",
       "deadline": "2026-12-01",
       "deadlineKind": "official",
       "deadlineTime": "23:59 CET",
       "fee": "€50 до 01.12 (23:59 CET), потом €150",
       "fund": "potential",
-      "funding": "Merit Scholarships — конкурс; наличие выплаты на жизнь уточнять",
+      "funding": "Merit-Based International Scholarships 2027/28: tuition waiver, возможная годовая выплата до €10k gross (не каждый тип); DSU — отдельная need-based схема.",
       "link": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/deadlines",
-      "action": "Начать и отправить заявку в Early Bird.",
-      "risk": "Срок раннего периода 1 дек; поздний период январь, но условия стипендии могут различаться.",
-      "notes": "General call до 28.01.2027. Merit-стипендии — отдельно, проверять на странице стипендий.",
+      "action": "Заявка MSc CSE подана и оплачена 01.12.2026; подать отдельную Merit-Based International Scholarship до 15.12.2026 12:00 CET; затем отслеживать решение IAO.",
+      "risk": "Merit scholarship НЕ назначается автоматически: отдельная анкета до 15.12.2026 12:00 CET. DSU 2027/28 — ждать летний конкурс и готовить семейные финансовые документы/ISEEU parificato.",
+      "notes": "Подтверждено официальным Application receipt PoliMi от 01.12.2026: MSc Computer Science and Engineering, Milano Leonardo, 1st semester 2027/28; €50 application fee оплачено через pagoPA (€1.70 комиссия). Две позиции CSE в квитанции; AI T2I — основной выбранный учебный план. Merit: отдельная анкета без доплаты, условия 2027/28; DSU — отдельный нужда-ориентированный конкурс (обычно июнь), следить за совместимостью двух грантов.",
       "topics": [
         "AI",
         "ML",
@@ -27,13 +27,13 @@
         "CS"
       ],
       "evidence": "Официальный календарь Polimi 2027/28",
-      "target": "2026-11-30",
+      "target": "2026-12-01",
       "cover": {
         "tuition": "cond",
         "living": "cond"
       },
       "emjm": false,
-      "verified": "2026-11-16"
+      "verified": "2026-12-01"
     },
     {
       "id": "glasgow",
@@ -2156,6 +2156,25 @@
       "time": "",
       "app": "vilniustech",
       "note": "По циклу 2025/26."
+    },
+    {
+      "id": "polimi-merit-deadline-2027",
+      "date": "2026-12-15",
+      "title": "PoliMi — Merit-Based Scholarship 2027/28: отдельная анкета",
+      "type": "deadline",
+      "confidence": "official",
+      "time": "12:00 CET",
+      "app": "polimi",
+      "note": "Срок подачи отдельной анкеты; не путать с уже оплаченной MSc-заявкой. 16:00 Астана."
+    },
+    {
+      "id": "polimi-dsu-check-2027",
+      "date": "2027-06-01",
+      "title": "PoliMi — проверить публикацию DSU Call 2027/28",
+      "type": "reminder",
+      "confidence": "estimate",
+      "app": "polimi",
+      "note": "Исторически в июне; 2027/28 срок ещё не объявлен. Финансовые документы семьи/ISEEU."
     }
   ],
   "tasks": [
@@ -2166,8 +2185,8 @@
       "due": "2026-11-22",
       "category": "Ноябрь",
       "priority": "P1",
-      "detail": "Уточнить 2027/28 условия и комплект документов.",
-      "done": false
+      "detail": "Выполнено: анкета, мотивация T2I, документы и программы зафиксированы после оплаты 01.12.2026.",
+      "done": true
     },
     {
       "id": "polimi-submit",
@@ -2176,8 +2195,8 @@
       "due": "2026-11-30",
       "category": "Ноябрь",
       "priority": "P1",
-      "detail": "€50 до 1 декабря.",
-      "done": false
+      "detail": "Выполнено 01.12.2026: €50 уплачено через pagoPA; квитанция PoliMi подтверждает application successfully completed.",
+      "done": true
     },
     {
       "id": "mb-program",
@@ -2764,6 +2783,36 @@
       "category": "Декабрь",
       "priority": "P1",
       "detail": "Проверить новый транскрипт, IELTS, programme choice, ответы SCAI, полный грант, обязательства и заявку до нажатия Pay and Submit. 20 декабря — внутренний ориентир, не дедлайн NU.",
+      "done": false
+    },
+    {
+      "id": "polimi-merit-2027",
+      "title": "PoliMi: отправить отдельную заявку Merit-Based International Scholarships 2027/28",
+      "app": "polimi",
+      "due": "2026-12-15",
+      "category": "Декабрь",
+      "priority": "P1",
+      "detail": "СРОЧНО. Online Services → Benefits and Agreements → Economic Benefits → Scholarships for International Master of Science Students a.y. 2027/28. Подать и сохранить scholarship receipt до 15.12.2026 12:00 CET (16:00 Астана). Отдельного application fee нет. MSc Early Bird оплачена 01.12.2026; IELTS 7.5 уже загружен (языковой дедлайн 04.03.2027). Проверить вопросы/поля формы и официальный 2027/28 Call.",
+      "done": false
+    },
+    {
+      "id": "polimi-dsu-documents-2027",
+      "title": "PoliMi: подготовить финансовые документы для DSU 2027/28 (ISEEU parificato)",
+      "app": "polimi",
+      "due": "2027-05-15",
+      "category": "Май",
+      "priority": "P2",
+      "detail": "DSU — отдельная социальная/need-based поддержка, НЕ Merit. Начать сбор справок о доходах и имуществе семьи в Казахстане (потребуются перевод и подтверждение по правилам нового Call), выяснить CAF и ISEEU parificato. Дедлайн по новому конкурсу ещё не опубликован.",
+      "done": false
+    },
+    {
+      "id": "polimi-dsu-apply-2027",
+      "title": "PoliMi: подать DSU Benefits 2027/28 после выхода летнего Call",
+      "app": "polimi",
+      "due": "2027-06-15",
+      "category": "Июнь",
+      "priority": "P2",
+      "detail": "Ориентир: PoliMi публикует DSU Call в июне, дата и deadline 2027/28 НЕ подтверждены. Online Services → Benefits and agreements → Application form → DSU Benefits; подготовить ISEEU parificato, получить receipt. Проверить несовместимость с Merit.",
       "done": false
     }
   ],
