@@ -485,16 +485,16 @@
       "degree": "MSc",
       "priority": "P1",
       "status": "Preparing",
-      "deadline": null,
-      "deadlineKind": "unconfirmed",
-      "deadlineTime": "",
+      "deadline": "2027-02-15",
+      "deadlineKind": "official",
+      "deadlineTime": "время не указано; Пекин UTC+8",
       "fee": "CNY 600 (после проверки документов)",
       "fund": "full",
       "funding": "CSC Type B (agency 10007): обучение, общежитие, стипендия CNY 3 000/мес, страховка",
-      "link": "https://isc.bit.edu.cn/admissionsaid/financialaid/scholarships/b112920.htm",
-      "action": "Написать потенциальным руководителям; собрать рекомендации BIT/ AITU.",
-      "risk": "Для CSC могут требоваться supervisor acceptance и отдельные формы.",
-      "notes": "Call 2027 ещё не опубликован. В прошлом цикле: 1-й раунд 15.10–15.02, 2-й 16.02–15.04. Нужны 2 письма от (ассоц.) профессоров и форма BIT Advisor recommendation.",
+      "link": "https://isc.bit.edu.cn/aboutbit/faq/84149842ac8146cd9ab7be3ceceb5da8.htm",
+      "action": "CSC Type B BIT: отправить заявку в 1-м раунде до 15.02.2027; 2-й раунд — до 15.04.2027. Проверить supervisor recommendation, две академические рекомендации и обе платформы: BIT + CSC.",
+      "risk": "Для CSC Type B есть отдельный портал CSC; 15.02 — первый раунд, 15.04 — второй, а не перенос общего дедлайна. Уточнить доступность англоязычного CS/AI.",
+      "notes": "Официальные сроки BIT 2027: CSC 1-й раунд 15.10.2026–15.02.2027, 2-й 16.02–15.04.2027; самостоятельная подача до 01.06.2027. CSC Type B agency 10007. Рекомендации профессоров и формы BIT. Ты уже учился по обмену в BIT.",
       "topics": [
         "AI",
         "ML",
@@ -502,14 +502,14 @@
         "NLP",
         "GenAI"
       ],
-      "evidence": "Переписка с BIT, CSC 2027 требует проверки",
-      "target": null,
+      "evidence": "BIT International Student Center — 2027 scholarship and graduate admission guides",
+      "target": "2027-02-15",
       "cover": {
         "tuition": "yes",
         "living": "yes"
       },
       "emjm": false,
-      "verified": "2026-11-16"
+      "verified": "2026-12-02"
     },
     {
       "id": "bologna",
@@ -844,22 +844,22 @@
       "fund": "potential",
       "funding": "Освобождение от оплаты, стипендия и вклад в жильё; не покрывает все расходы",
       "link": "https://stipendiumhungaricum.hu/apply/",
-      "action": "Проверить 2027/28 call и Казахстанскую sending-partner nomination.",
-      "risk": "",
-      "notes": "Call 2027/28 ещё не опубликован. В прошлом цикле единственный дедлайн — 15.01.2026. Нужна номинация sending partner (Казахстан). Магистранты обязаны пройти 2 семестра венгерского (бесплатно).",
+      "action": "Следить за публикацией Call 2027/28 на stipendiumhungaricum.hu; подать через венгерский портал И отдельно пройти казахстанский отбор/номинацию. Дату 15.01.2027 не считать подтверждённой.",
+      "risk": "Официальный дедлайн 2027/28 пока не опубликован; в 2026/27 был 15.01.2026. Казахстанский sending-partner этап имеет самостоятельные даты.",
+      "notes": "По состоянию на 02.12.2026 официальная страница сообщает об ожидаемом открытии 2027/28. Предыдущий срок 15.01.2026 — только исторический ориентир, НЕ дедлайн текущего набора. Требуется номинация Казахстана.",
       "topics": [
         "CS",
         "AI",
         "ML"
       ],
-      "evidence": "Дата 2027 ещё не объявлена",
+      "evidence": "stipendiumhungaricum.hu/news/stipendium-hungaricum-scholarship-applications-opening-soon/",
       "target": null,
       "cover": {
         "tuition": "yes",
         "living": "partial"
       },
       "emjm": false,
-      "verified": "2026-11-16"
+      "verified": "2026-12-02"
     },
     {
       "id": "sapienza",
@@ -1536,9 +1536,9 @@
       "fund": "potential",
       "funding": "Конкурс CSC: обучение и средства на проживание по правилам 2027/28, возможные дополнительные условия Казахстана",
       "link": "https://www.campuschina.org/",
-      "action": "Найти официальное объявление ЦМП/Посольства КНР для граждан Казахстана: квота, agency number, срок и требования; сравнить Type A и BIT Type B.",
+      "action": "Ожидать официального объявления Казахстана/Посольства КНР о CSC Type A 2027/28. Не переносить сроки других стран или вузов на казахстанскую квоту.",
       "risk": "Срок 15 января и agency number не подтверждены для Казахстана; не использовать даты других стран.",
-      "notes": "Отдельная грантовая возможность, не вуз. Не применять сроки CSC Type A других стран к заявке из Казахстана.",
+      "notes": "По состоянию на 02.12.2026 общий CSC не имеет единого мирового дедлайна: Type A определяется местным sending partner/посольством. Дату для граждан Казахстана необходимо отдельно подтвердить.",
       "topics": [
         "CS",
         "AI",
@@ -1551,7 +1551,7 @@
         "living": "cond"
       },
       "emjm": false,
-      "verified": "2026-11-28"
+      "verified": "2026-12-02"
     },
     {
       "id": "rwth-ds",
@@ -1700,6 +1700,179 @@
       },
       "emjm": false,
       "verified": "2026-11-28"
+    },
+    {
+      "id": "tongji-csc-2027",
+      "uni": "Tongji University",
+      "program": "2027 Graduate CS / AI / Data Science — CSC High-Level Postgraduate",
+      "region": "Asia",
+      "country": "Китай",
+      "track": "Computer Science / AI (конкретную программу уточнить)",
+      "degree": "MSc",
+      "priority": "P1",
+      "status": "Researching",
+      "deadline": "2026-12-20",
+      "deadlineKind": "official",
+      "deadlineTime": "время окончания уточнить (Пекин UTC+8)",
+      "fee": "Проверить в правилах 2027",
+      "fund": "full",
+      "funding": "CSC High-Level Postgraduate: полная поддержка при присуждении гранта (обучение, проживание/жильё, страховка по условиям CSC)",
+      "link": "https://study.tongji.edu.cn/en/ADMISSION/Application_Information_Updates.htm",
+      "action": "Срочно проверить англоязычный CS/AI магистерский трек и подать на CSC High-Level Postgraduate до 20.12.2026.",
+      "risk": "CSC deadline 20.12.2026 отличается от сроков Shanghai Municipal Scholarship (20.03.2027). Требования программы, fee и наличие английского трека проверить.",
+      "notes": "Официальная страница Tongji: CSC High-Level Postgraduate Program и self-funded — 25.10–20.12.2026; отдельный конкурс Shanghai scholarship — 10.01–20.03.2027. Подтвердить выбор программы до подачи.",
+      "topics": [
+        "CS",
+        "AI",
+        "ML",
+        "DS"
+      ],
+      "evidence": "Tongji University official 2027 Application Information Updates",
+      "target": "2026-12-20",
+      "cover": {
+        "tuition": "yes",
+        "living": "yes"
+      },
+      "emjm": false,
+      "verified": "2026-12-02"
+    },
+    {
+      "id": "zju-csc-2027",
+      "uni": "Zhejiang University (ZJU)",
+      "program": "MSc Computer Science / AI — CSC Type B",
+      "region": "Asia",
+      "country": "Китай",
+      "track": "Computer Science / Artificial Intelligence — eligibility check",
+      "degree": "MSc",
+      "priority": "P1",
+      "status": "Researching",
+      "deadline": "2026-12-31",
+      "deadlineKind": "official",
+      "deadlineTime": "Пекин UTC+8; точное время проверить",
+      "fee": "Проверить",
+      "fund": "full",
+      "funding": "CSC Type B — полная стипендия при присуждении; зависит от соответствия выбранной программе",
+      "link": "https://iczu.zju.edu.cn/admissionsen/95467/list.htm",
+      "action": "Подобрать подходящую англоязычную MSc CS/AI в ZJU и отправить заявку CSC Type B до 31.12.2026.",
+      "risk": "Не путать дедлайн CSC Type B (31.12.2026) с обычной подачей и иными стипендиями ZJU в феврале–мае.",
+      "notes": "Дата Type B взята из официального graduate admissions 2027. Перед подачей проверить каталог English-taught Master’s 2027 и ограничения по CSC для конкретного трека.",
+      "topics": [
+        "AI",
+        "ML",
+        "CS",
+        "DS"
+      ],
+      "evidence": "Zhejiang University official 2027 Graduate Application Guide",
+      "target": "2026-12-31",
+      "cover": {
+        "tuition": "yes",
+        "living": "yes"
+      },
+      "emjm": false,
+      "verified": "2026-12-02"
+    },
+    {
+      "id": "sjtu-csc-2027",
+      "uni": "Shanghai Jiao Tong University (SJTU)",
+      "program": "2027 Graduate CS / AI — Chinese Government Scholarship",
+      "region": "Asia",
+      "country": "Китай",
+      "track": "Computer Science / AI — exact MSc eligibility check",
+      "degree": "MSc",
+      "priority": "P1",
+      "status": "Researching",
+      "deadline": "2027-02-15",
+      "deadlineKind": "official",
+      "deadlineTime": "Пекин UTC+8; время уточнить",
+      "fee": "Проверить",
+      "fund": "full",
+      "funding": "CSC through SJTU (полная/частичная по типу назначения); Shanghai Government Scholarship — отдельный путь",
+      "link": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/268",
+      "action": "CSC через SJTU: крайний срок 15.02.2027; Shanghai Government и SJTU scholarships — 31.03.2027. Подобрать трек и проверить условия.",
+      "risk": "Разные дедлайны для CSC и внутривузовских/Shanghai стипендий. Уточнить язык MSc.",
+      "notes": "Официальный SJTU 2027 graduate admission guide: CSC final deadline 15.02.2027; Shanghai Government/SJTU scholarships — 31.03.2027.",
+      "topics": [
+        "AI",
+        "CS",
+        "ML",
+        "DS"
+      ],
+      "evidence": "SJTU 2027 International Graduate Admissions Guide",
+      "target": "2027-02-15",
+      "cover": {
+        "tuition": "cond",
+        "living": "cond"
+      },
+      "emjm": false,
+      "verified": "2026-12-02"
+    },
+    {
+      "id": "tsinghua-csc-2027",
+      "uni": "Tsinghua University",
+      "program": "MSc Computer Science / AI — CSC route (program-specific)",
+      "region": "Asia",
+      "country": "Китай",
+      "track": "Computer Science / Artificial Intelligence",
+      "degree": "MSc",
+      "priority": "P1",
+      "status": "Researching",
+      "deadline": null,
+      "deadlineKind": "unconfirmed",
+      "deadlineTime": "",
+      "fee": "Проверить по программе",
+      "fund": "full",
+      "funding": "Chinese Government Scholarship (CGS), при назначении может покрывать tuition, общежитие/выплату на жильё, stipend, страховку",
+      "link": "https://yz.tsinghua.edu.cn/en/info/1035/1583.htm",
+      "action": "Для CSC Tsinghua официально рекомендует завершить заявку к середине декабря 2026 (1-й раунд); ТОЧНЫЙ день и дедлайн зависят от факультета/программы. Проверить каталог MSc.",
+      "risk": "«Середина декабря» — рекомендация университета, НЕ универсальный формальный дедлайн. Не записывать 15.12 как подтверждённую дату.",
+      "notes": "Tsinghua 2027 Graduate Application Reminders: CSC applicants strongly advised to finish online application by mid-December 2026, first-round deadline; programme-specific dates in graduate catalog.",
+      "topics": [
+        "CS",
+        "AI",
+        "ML"
+      ],
+      "evidence": "Tsinghua 2027 Graduate Application Reminders",
+      "target": null,
+      "cover": {
+        "tuition": "cond",
+        "living": "cond"
+      },
+      "emjm": false,
+      "verified": "2026-12-02"
+    },
+    {
+      "id": "pku-csc-2027",
+      "uni": "Peking University (PKU)",
+      "program": "MSc Computer Science — CSC Type B (programme check)",
+      "region": "Asia",
+      "country": "Китай",
+      "track": "Computer Science / AI",
+      "degree": "MSc",
+      "priority": "P2",
+      "status": "Researching",
+      "deadline": null,
+      "deadlineKind": "unconfirmed",
+      "deadlineTime": "",
+      "fee": "Проверить по школе/программе",
+      "fund": "potential",
+      "funding": "CSC Type B / PKU scholarship; финансирование зависит от программы и присуждения",
+      "link": "https://isd.pku.edu.cn/en/detail.php?id=729",
+      "action": "Найти актуальную страницу CS MSc PKU 2027, уточнить доступность английского обучения и deadline конкретного факультета/CSC.",
+      "risk": "Общий календарь PKU не заменяет программу School of Computer Science; дедлайн CSC и английские требования могут различаться.",
+      "notes": "В PKU есть 2027 Graduate Application Guide, но конкретные детали CS MSc и CSC необходимо сверить с факультетом; не ставим дедлайн без проверки.",
+      "topics": [
+        "CS",
+        "AI",
+        "ML"
+      ],
+      "evidence": "Peking University 2027 graduate application and school-specific requirements",
+      "target": null,
+      "cover": {
+        "tuition": "cond",
+        "living": "cond"
+      },
+      "emjm": false,
+      "verified": "2026-12-02"
     }
   ],
   "profile": {},
@@ -2175,6 +2348,66 @@
       "confidence": "estimate",
       "app": "polimi",
       "note": "Исторически в июне; 2027/28 срок ещё не объявлен. Финансовые документы семьи/ISEEU."
+    },
+    {
+      "id": "c-tongji-csc27",
+      "date": "2026-12-20",
+      "title": "Tongji — CSC High-Level Postgraduate",
+      "type": "deadline",
+      "confidence": "official",
+      "time": "время уточнить",
+      "app": "tongji-csc-2027",
+      "note": "Дедлайн CSC Type B/High-Level; Shanghai scholarship позже."
+    },
+    {
+      "id": "c-zju-csc27",
+      "date": "2026-12-31",
+      "title": "Zhejiang University — CSC Type B",
+      "type": "deadline",
+      "confidence": "official",
+      "time": "время уточнить",
+      "app": "zju-csc-2027",
+      "note": "Официальный дедлайн Type B для 2027."
+    },
+    {
+      "id": "c-bit-csc27-r1",
+      "date": "2027-02-15",
+      "title": "BIT — CSC Type B, раунд 1",
+      "type": "deadline",
+      "confidence": "official",
+      "time": "время уточнить",
+      "app": "bit",
+      "note": "Отдельно существует раунд 2 до 15 апреля."
+    },
+    {
+      "id": "c-bit-csc27-r2",
+      "date": "2027-04-15",
+      "title": "BIT — CSC Type B, раунд 2",
+      "type": "deadline",
+      "confidence": "official",
+      "time": "время уточнить",
+      "app": "bit",
+      "note": "Второй раунд, требования и доступность мест уточнить."
+    },
+    {
+      "id": "c-sjtu-csc27",
+      "date": "2027-02-15",
+      "title": "SJTU — CSC через университет",
+      "type": "deadline",
+      "confidence": "official",
+      "time": "время уточнить",
+      "app": "sjtu-csc-2027",
+      "note": "Финальный дедлайн CSC через университет."
+    },
+    {
+      "id": "c-sjtu-other27",
+      "date": "2027-03-31",
+      "title": "SJTU — Shanghai/SJTU Scholarships",
+      "type": "deadline",
+      "confidence": "official",
+      "time": "время уточнить",
+      "app": "sjtu-csc-2027",
+      "note": "Не путать с дедлайном CSC 15 февраля."
     }
   ],
   "tasks": [
@@ -2813,6 +3046,76 @@
       "category": "Июнь",
       "priority": "P2",
       "detail": "Ориентир: PoliMi публикует DSU Call в июне, дата и deadline 2027/28 НЕ подтверждены. Online Services → Benefits and agreements → Application form → DSU Benefits; подготовить ISEEU parificato, получить receipt. Проверить несовместимость с Merit.",
+      "done": false
+    },
+    {
+      "id": "hunga-2027-check",
+      "title": "Проверить публикацию SH 2027/28 и дедлайн Казахстана",
+      "app": "elte",
+      "due": "2026-12-10",
+      "category": "2026-12",
+      "priority": "P1",
+      "detail": "Официальная дата не опубликована по состоянию на 02.12.2026; держать как контрольную дату, НЕ как дедлайн.",
+      "done": false
+    },
+    {
+      "id": "tsinghua-csc-check",
+      "title": "Tsinghua: уточнить 1-й раунд CSC до середины декабря",
+      "app": "tsinghua-csc-2027",
+      "due": "2026-12-10",
+      "category": "2026-12",
+      "priority": "P1",
+      "detail": "Внутренний срок подготовки, не официальный дедлайн; факультет назначает конкретную дату.",
+      "done": false
+    },
+    {
+      "id": "tongji-csc-submit",
+      "title": "Tongji: заявка на CSC High-Level",
+      "app": "tongji-csc-2027",
+      "due": "2026-12-20",
+      "category": "2026-12",
+      "priority": "P1",
+      "detail": "Официальный дедлайн CSC, проверить английский CS/AI трек.",
+      "done": false
+    },
+    {
+      "id": "zju-csc-submit",
+      "title": "ZJU: CSC Type B",
+      "app": "zju-csc-2027",
+      "due": "2026-12-31",
+      "category": "2026-12",
+      "priority": "P1",
+      "detail": "Официальный дедлайн CSC Type B; проверить совместимость MSc программы.",
+      "done": false
+    },
+    {
+      "id": "bit-csc-round1",
+      "title": "BIT: завершить заявку CSC в 1-й раунд",
+      "app": "bit",
+      "due": "2027-02-15",
+      "category": "2027-02",
+      "priority": "P1",
+      "detail": "Официальный срок; есть 2-й раунд 15.04.",
+      "done": false
+    },
+    {
+      "id": "sjtu-csc-submit",
+      "title": "SJTU: CSC через университет",
+      "app": "sjtu-csc-2027",
+      "due": "2027-02-15",
+      "category": "2027-02",
+      "priority": "P1",
+      "detail": "Официальный последний день заявки CSC через SJTU.",
+      "done": false
+    },
+    {
+      "id": "csc-kaz-route",
+      "title": "CSC Type A Казахстан: уточнить официальную дату",
+      "app": "csc-type-a-kz",
+      "due": "2026-12-12",
+      "category": "2026-12",
+      "priority": "P1",
+      "detail": "Это внутренняя дата проверки, НЕ дедлайн гранта.",
       "done": false
     }
   ],
@@ -4939,7 +5242,8 @@
     "verifiedEitDate": "2026-11-13",
     "dashboardRelease": "v18",
     "dataVerified": "2026-11-28",
-    "note": "Корея KAIST/GIST/Seoul Tech Scholarship/GKS в резерве (P3/Hold); не поднимать без запроса. Активные дедлайны и задачи для отложенных скрываются."
+    "note": "Корея KAIST/GIST/Seoul Tech Scholarship/GKS в резерве (P3/Hold); не поднимать без запроса. Активные дедлайны и задачи для отложенных скрываются.",
+    "lastVerified": "2026-12-02"
   },
   "erasmus": [
     {
