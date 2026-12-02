@@ -1788,9 +1788,9 @@
       "fund": "full",
       "funding": "CSC through SJTU (полная/частичная по типу назначения); Shanghai Government Scholarship — отдельный путь",
       "link": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/268",
-      "action": "CSC через SJTU: крайний срок 15.02.2027; Shanghai Government и SJTU scholarships — 31.03.2027. Подобрать трек и проверить условия.",
+      "action": "Подать заявку на CSC в 1-м раунде до 15.12.2026 либо в финальном до 15.02.2027; проверить программу MSc CS/AI.",
       "risk": "Разные дедлайны для CSC и внутривузовских/Shanghai стипендий. Уточнить язык MSc.",
-      "notes": "Официальный SJTU 2027 graduate admission guide: CSC final deadline 15.02.2027; Shanghai Government/SJTU scholarships — 31.03.2027.",
+      "notes": "Официальный SJTU 2027 graduate admission guide: CSC final deadline 15.02.2027; Shanghai Government/SJTU scholarships — 31.03.2027. Первый раунд CSC заканчивается 15.12.2026, финальный срок 15.02.2027.",
       "topics": [
         "AI",
         "CS",
@@ -2408,6 +2408,16 @@
       "time": "время уточнить",
       "app": "sjtu-csc-2027",
       "note": "Не путать с дедлайном CSC 15 февраля."
+    },
+    {
+      "id": "c-sjtu-csc-first27",
+      "date": "2026-12-15",
+      "title": "SJTU — CSC первый раунд",
+      "type": "deadline",
+      "confidence": "official",
+      "time": "время уточнить",
+      "app": "sjtu-csc-2027",
+      "note": "Первый раунд; финальный дедлайн 15 февраля 2027."
     }
   ],
   "tasks": [
@@ -3116,6 +3126,16 @@
       "category": "2026-12",
       "priority": "P1",
       "detail": "Это внутренняя дата проверки, НЕ дедлайн гранта.",
+      "done": false
+    },
+    {
+      "id": "sjtu-csc-first",
+      "title": "SJTU: первый раунд CSC",
+      "app": "sjtu-csc-2027",
+      "due": "2026-12-15",
+      "category": "2026-12",
+      "priority": "P1",
+      "detail": "Первый дедлайн CSC. Финальный раунд до 15.02.2027.",
       "done": false
     }
   ],
