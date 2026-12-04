@@ -478,12 +478,12 @@
     {
       "id": "bit",
       "uni": "Beijing Institute of Technology (BIT)",
-      "program": "Master Computer Science / AI + CSC Type B",
+      "program": "MSc Computer Science and Technology — CSC Type B (резерв); Type A: 3-й приоритет",
       "region": "Asia",
       "country": "Китай",
       "track": "AI / Computer Science",
       "degree": "MSc",
-      "priority": "P1",
+      "priority": "P2",
       "status": "Preparing",
       "deadline": "2027-02-15",
       "deadlineKind": "official",
@@ -492,9 +492,9 @@
       "fund": "full",
       "funding": "CSC Type B (agency 10007): обучение, общежитие, стипендия CNY 3 000/мес, страховка",
       "link": "https://isc.bit.edu.cn/aboutbit/faq/84149842ac8146cd9ab7be3ceceb5da8.htm",
-      "action": "CSC Type B BIT: отправить заявку в 1-м раунде до 15.02.2027; 2-й раунд — до 15.04.2027. Проверить supervisor recommendation, две академические рекомендации и обе платформы: BIT + CSC.",
-      "risk": "Для CSC Type B есть отдельный портал CSC; 15.02 — первый раунд, 15.04 — второй, а не перенос общего дедлайна. Уточнить доступность англоязычного CS/AI.",
-      "notes": "Официальные сроки BIT 2027: CSC 1-й раунд 15.10.2026–15.02.2027, 2-й 16.02–15.04.2027; самостоятельная подача до 01.06.2027. CSC Type B agency 10007. Рекомендации профессоров и формы BIT. Ты уже учился по обмену в BIT.",
+      "action": "Сохранить BIT как 3-й выбор в Type A и отдельный резерв CSC Type B; дождаться ответа BIT о допустимости одновременной подачи Type A/B с BIT; первый раунд Type B до 15.02.2027.",
+      "risk": "CSC Type A и B совместимость ещё не подтверждена BIT; две стипендии одновременно получать нельзя. BIT — запасной вариант после NJU и SJTU.",
+      "notes": "Официальные сроки BIT 2027: CSC 1-й раунд 15.10.2026–15.02.2027, 2-й 16.02–15.04.2027; самостоятельная подача до 01.06.2027. CSC Type B agency 10007. Рекомендации профессоров и формы BIT. Ты уже учился по обмену в BIT. 04.12.2026: Пользователь выбрал BIT запасным третьим вузом после NJU и SJTU; отдельный Type B только как резерв.",
       "topics": [
         "AI",
         "ML",
@@ -509,7 +509,7 @@
         "living": "yes"
       },
       "emjm": false,
-      "verified": "2026-12-02"
+      "verified": "2026-12-04"
     },
     {
       "id": "bologna",
@@ -1525,20 +1525,20 @@
       "program": "Chinese Government Scholarship 2027/28 (Type A, Kazakhstan route)",
       "region": "Scholarships",
       "country": "Китай",
-      "track": "Government funding — university choice required",
+      "track": "CSC Type A · 1 NJU → 2 SJTU → 3 BIT",
       "degree": "Scholarship",
-      "priority": "P2",
+      "priority": "P1",
       "status": "Preparing",
       "deadline": "2027-01-15",
       "deadlineKind": "official",
       "deadlineTime": "включительно; время приёма уточнить на eGov/ЦМП",
-      "fee": "Уточнить для Казахстана",
+      "fee": "Agency No. 3981; сбор при подаче — уточнить",
       "fund": "potential",
       "funding": "Конкурс CSC: обучение и средства на проживание по правилам 2027/28, возможные дополнительные условия Казахстана",
       "link": "https://www.bolashak.gov.kz/ru/allnews/nachalsya-priem-dokumentov-v-vuzy-kitaya",
-      "action": "Срочно подать заявку CSC Type A на campuschina.org и документы через eGov.kz или лично в Центр международных программ до 15.01.2027; уточнить agency number, список вузов, требования и совместимость с Type B.",
-      "risk": "46 грантов распределяются между бакалавриатом, магистратурой и докторантурой, это НЕ 46 мест для MSc. Параллельная подача Type B возможна в рамках общих лимитов CSC, но ограничения казахстанского sending partner и выбранного университета нужно подтвердить.",
-      "notes": "Официальное объявление ЦМП: приём 27.11.2026–15.01.2027 включительно, 46 грантов на 2027/28 по всем уровням; CSC online + eGov.kz или личная подача в ЦМП. HSK необходим для китайскоязычных треков. 15 января — именно дедлайн казахстанского отбора Type A.",
+      "action": "CSC Type A до 15.01.2027: подача через CSC + eGov/ЦМП. Приоритеты: 1) Nanjing University (NJU), 2) Shanghai Jiao Tong (SJTU), 3) Beijing Institute of Technology (BIT). В анкете до 3 университетов и 1 специальность; проверить совместимость кодов специальностей и предварительное письмо NJU.",
+      "risk": "ЦМП подтвердил: один общий major, три университета, pre-admission letter только одного вуза. Сочетание Type A и Type B — решает принимающая сторона; нельзя получать две китайские государственные/университетские стипендии одновременно.",
+      "notes": "Официальное объявление ЦМП: приём 27.11.2026–15.01.2027 включительно, 46 грантов на 2027/28 по всем уровням; CSC online + eGov.kz или личная подача в ЦМП. HSK необходим для китайскоязычных треков. 15 января — именно дедлайн казахстанского отбора Type A. Письменный ответ ЦМП 03.12.2026: Agency Number 3981; до 3 вузов, 1 специальность, одно Pre-admission Letter; выпуск июнь 2027 допускается при выполнении условий. Приоритет пользователя: NJU → SJTU → BIT. ЦМП не подтвердил совместимость CS и AI с разными кодами; письмо с вопросом уже отправлено.",
       "topics": [
         "CS",
         "AI",
@@ -1551,7 +1551,7 @@
         "living": "cond"
       },
       "emjm": false,
-      "verified": "2026-12-02"
+      "verified": "2026-12-04"
     },
     {
       "id": "rwth-ds",
@@ -1774,7 +1774,7 @@
     {
       "id": "sjtu-csc-2027",
       "uni": "Shanghai Jiao Tong University (SJTU)",
-      "program": "2027 Graduate CS / AI — Chinese Government Scholarship",
+      "program": "MSc Computer Science and Technology (081200) — CSC Type A, 2-й выбор; Type B отдельно",
       "region": "Asia",
       "country": "Китай",
       "track": "Computer Science / AI — exact MSc eligibility check",
@@ -1788,9 +1788,9 @@
       "fund": "full",
       "funding": "CSC through SJTU (полная/частичная по типу назначения); Shanghai Government Scholarship — отдельный путь",
       "link": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/268",
-      "action": "Подать заявку на CSC в 1-м раунде до 15.12.2026 либо в финальном до 15.02.2027; проверить программу MSc CS/AI.",
-      "risk": "Разные дедлайны для CSC и внутривузовских/Shanghai стипендий. Уточнить язык MSc.",
-      "notes": "Официальный SJTU 2027 graduate admission guide: CSC final deadline 15.02.2027; Shanghai Government/SJTU scholarships — 31.03.2027. Первый раунд CSC заканчивается 15.12.2026, финальный срок 15.02.2027.",
+      "action": "SJTU 2-й выбор в CSC Type A; уточнить preadmission/supervisor и отдельную университетскую заявку, совместимость major 081200 с NJU AI 085410 и BIT CS. Ждать ответ SJTU.",
+      "risk": "CSC Type A предполагает одну специальность, NJU AI (085410) и SJTU CS (081200) имеют разные коды; совместимость не подтверждена.",
+      "notes": "Официальный SJTU 2027 graduate admission guide: CSC final deadline 15.02.2027; Shanghai Government/SJTU scholarships — 31.03.2027. Первый раунд CSC заканчивается 15.12.2026, финальный срок 15.02.2027. В текущем плане SJTU — второй приоритет Type A; English-taught CS and Technology (081200), продолжительность 2.5 года, проверка условий CSC обязательна.",
       "topics": [
         "AI",
         "CS",
@@ -1804,7 +1804,7 @@
         "living": "cond"
       },
       "emjm": false,
-      "verified": "2026-12-02"
+      "verified": "2026-12-04"
     },
     {
       "id": "tsinghua-csc-2027",
@@ -1873,6 +1873,152 @@
       },
       "emjm": false,
       "verified": "2026-12-02"
+    },
+    {
+      "id": "jhu-ds-bolashak-2027",
+      "uni": "Johns Hopkins University",
+      "program": "MSE Data Science",
+      "region": "North America",
+      "country": "США",
+      "track": "AI / Data Science / Computer Science",
+      "degree": "MSc",
+      "priority": "P1",
+      "status": "Researching",
+      "deadline": "2027-01-15",
+      "deadlineKind": "verify",
+      "deadlineTime": "",
+      "fee": "$0 — graduate Engineering application (перепроверить перед отправкой)",
+      "fund": "potential",
+      "funding": "Внешнее финансирование через «Болашак» возможно только после подтверждения правил и перечня университетов 2027 года; не считать стипендию назначенной.",
+      "link": "https://engineering.jhu.edu/ams/academics/graduate-studies/masters-data-science/",
+      "action": "Подать бесплатную заявку на MSE Data Science; подтвердить equivalency трёхлетнего диплома AITU и требования к документам; запросить сведения по спонсорству «Болашак».",
+      "risk": "Конкурс высокий; список «Болашак» 2027 не подтверждён.",
+      "notes": "QS by Subject 2026: Data Science & AI #50; Computer Science #=67. Университет присутствует в перечне «Болашака» 2024–2026; применимость в 2027 и условия по специальности/Top 100 уточняются у ЦМП. Статус заявки — исследование; никаких отправленных заявок не подразумевается.",
+      "topics": [
+        "AI",
+        "ML",
+        "DS",
+        "CS"
+      ],
+      "evidence": "Перечень Болашак 2024–2026 + индивидуальный шорт-лист QS 2026 (ранги требуют независимой перепроверки на QS)",
+      "target": "2027-01-15",
+      "cover": {
+        "tuition": "cond",
+        "living": "cond"
+      },
+      "emjm": false,
+      "verified": "2026-12-04",
+      "qs2026": "Data Science & AI #50; Computer Science #=67",
+      "bolashakRoute": "Bolashak 2027 — eligibility pending"
+    },
+    {
+      "id": "uva-mcs-bolashak-2027",
+      "uni": "University of Virginia",
+      "program": "Master of Computer Science (MCS)",
+      "region": "North America",
+      "country": "США",
+      "track": "AI / Data Science / Computer Science",
+      "degree": "MSc",
+      "priority": "P1",
+      "status": "Researching",
+      "deadline": "2027-01-30",
+      "deadlineKind": "verify",
+      "deadlineTime": "",
+      "fee": "$0 — Engineering application for Fall 2027",
+      "fund": "potential",
+      "funding": "Внешнее финансирование через «Болашак» возможно только после подтверждения правил и перечня университетов 2027 года; не считать стипендию назначенной.",
+      "link": "https://engineering.virginia.edu/department/computer-science/academics/graduate-programs/master-computer-science",
+      "action": "Подготовить MCS application; уточнить признание трёхлетнего диплома AITU и применимость к «Болашаку» 2027.",
+      "risk": "Предметный рейтинг CS вне Top 200; по DS & AI группа 101–200; если требуется QS Top 100 — может не подойти.",
+      "notes": "QS by Subject 2026: Data Science & AI 101–200; CS 201–250. Университет присутствует в перечне «Болашака» 2024–2026; применимость в 2027 и условия по специальности/Top 100 уточняются у ЦМП. Статус заявки — исследование; никаких отправленных заявок не подразумевается.",
+      "topics": [
+        "AI",
+        "ML",
+        "DS",
+        "CS"
+      ],
+      "evidence": "Перечень Болашак 2024–2026 + индивидуальный шорт-лист QS 2026 (ранги требуют независимой перепроверки на QS)",
+      "target": "2027-01-30",
+      "cover": {
+        "tuition": "cond",
+        "living": "cond"
+      },
+      "emjm": false,
+      "verified": "2026-12-04",
+      "qs2026": "Data Science & AI 101–200; CS 201–250",
+      "bolashakRoute": "Bolashak 2027 — eligibility pending"
+    },
+    {
+      "id": "gatech-analytics-bolashak-2027",
+      "uni": "Georgia Institute of Technology",
+      "program": "MS Analytics — Computational Data Analytics",
+      "region": "North America",
+      "country": "США",
+      "track": "AI / Data Science / Computer Science",
+      "degree": "MSc",
+      "priority": "P2",
+      "status": "Researching",
+      "deadline": "2027-03-01",
+      "deadlineKind": "verify",
+      "deadlineTime": "",
+      "fee": "$105 ориентир (international); перепроверить",
+      "fund": "potential",
+      "funding": "Внешнее финансирование через «Болашак» возможно только после подтверждения правил и перечня университетов 2027 года; не считать стипендию назначенной.",
+      "link": "https://www.analytics.gatech.edu/admissions",
+      "action": "Прежде чем оплачивать, получить от Georgia Tech письменное подтверждение эквивалентности трёхлетнего AITU BSc и проверить требования «Болашака».",
+      "risk": "Может требоваться эквивалент 4-летнего US bachelor; стоимость подачи и дедлайн нужно перепроверить.",
+      "notes": "QS by Subject 2026: Computer Science #34 (QS by Subject 2026; не рейтинг самой MS Analytics). Университет присутствует в перечне «Болашака» 2024–2026; применимость в 2027 и условия по специальности/Top 100 уточняются у ЦМП. Статус заявки — исследование; никаких отправленных заявок не подразумевается.",
+      "topics": [
+        "AI",
+        "ML",
+        "DS",
+        "CS"
+      ],
+      "evidence": "Перечень Болашак 2024–2026 + индивидуальный шорт-лист QS 2026 (ранги требуют независимой перепроверки на QS)",
+      "target": "2027-03-01",
+      "cover": {
+        "tuition": "cond",
+        "living": "cond"
+      },
+      "emjm": false,
+      "verified": "2026-12-04",
+      "qs2026": "Computer Science #34 (QS by Subject 2026; не рейтинг самой MS Analytics)",
+      "bolashakRoute": "Bolashak 2027 — eligibility pending"
+    },
+    {
+      "id": "nju-csc-type-a-2027",
+      "uni": "Nanjing University (NJU)",
+      "program": "MSc Artificial Intelligence (085410) / Computer Technology (085404) — CSC Type A (1-й выбор)",
+      "region": "Asia",
+      "country": "Китай",
+      "track": "AI / Computer Science — CSC Type A",
+      "degree": "MSc",
+      "priority": "P1",
+      "status": "Preparing",
+      "deadline": "2027-01-15",
+      "deadlineKind": "official",
+      "deadlineTime": "дедлайн национального CSC Type A через Казахстан; отдельный дедлайн NJU уточнить",
+      "fee": "Уточнить у NJU; CSC Type A through Kazakhstan — проверить отдельно",
+      "fund": "potential",
+      "funding": "CSC Type A: полное финансирование возможно при победе в конкурсе Казахстана и назначении стипендии",
+      "link": "https://hwxy.nju.edu.cn/English/StudyatNJU/Admissions/DegreeProgramsTaughtinEnglish/index.html",
+      "action": "NJU — первый выбор в CSC Type A, попытаться получить pre-admission letter именно от NJU. Письмо в NJU по AI, Type A и HSK3 уже отправлено; дождаться ответа. Уточнить единый major для трёх вузов.",
+      "risk": "В ЦМП можно выбрать одну специальность; NJU Artificial Intelligence код 085410, Computer Technology 085404, SJTU Computer Science and Technology 081200. Совместимость кодов не доказана. HSK 3 к окончанию обучения — подтвердить применимость к конкретной программе.",
+      "notes": "Новая стратегия пользователя 04.12.2026: NJU — основной выбор, SJTU — второй, BIT — третий резерв. По ранее изученному официальному NJU каталогу English-taught: AI 085410 и Computer Technology 085404, 2 года. Дедлайн 15 января 2027 относится к конкурсу Казахстана CSC Type A, не обязательно к самостоятельной заявке NJU.",
+      "topics": [
+        "AI",
+        "ML",
+        "CS",
+        "DS"
+      ],
+      "evidence": "NJU English-taught catalogue + ответ ЦМП от 03.12.2026",
+      "target": "2027-01-15",
+      "cover": {
+        "tuition": "cond",
+        "living": "cond"
+      },
+      "emjm": false,
+      "verified": "2026-12-04"
     }
   ],
   "profile": {},
@@ -2428,6 +2574,33 @@
       "time": "включительно",
       "app": "csc-type-a-kz",
       "note": "CSC + eGov/ЦМП; приём с 27.11.2026. 46 мест суммарно для бакалавриата, магистратуры и PhD."
+    },
+    {
+      "id": "c-jhu-ds-bolashak-2027",
+      "date": "2027-01-15",
+      "title": "Johns Hopkins — MSE Data Science (заявка)",
+      "type": "deadline",
+      "confidence": "verify",
+      "app": "jhu-ds-bolashak-2027",
+      "note": "$0 fee; дата подачи и условия Fall 2027 перепроверить."
+    },
+    {
+      "id": "c-uva-mcs-bolashak-2027",
+      "date": "2027-01-30",
+      "title": "UVA — Master of Computer Science",
+      "type": "deadline",
+      "confidence": "verify",
+      "app": "uva-mcs-bolashak-2027",
+      "note": "$0 fee; эквивалентность AITU bachelor проверить."
+    },
+    {
+      "id": "c-gatech-analytics-bolashak-2027",
+      "date": "2027-03-01",
+      "title": "Georgia Tech — MS Analytics (final)",
+      "type": "deadline",
+      "confidence": "verify",
+      "app": "gatech-analytics-bolashak-2027",
+      "note": "Платная заявка; проверка трехлетнего бакалавриата до оплаты."
     }
   ],
   "tasks": [
@@ -3146,6 +3319,46 @@
       "category": "2026-12",
       "priority": "P1",
       "detail": "Первый дедлайн CSC. Финальный раунд до 15.02.2027.",
+      "done": false
+    },
+    {
+      "id": "us-jhu-ds-apply",
+      "title": "Johns Hopkins MSE Data Science: бесплатная заявка",
+      "app": "jhu-ds-bolashak-2027",
+      "due": "2027-01-15",
+      "category": "Январь",
+      "priority": "P1",
+      "detail": "Подтвердить 2027 срок и $0 application fee, приготовить SOP/recommendations/transcript. Bolashak eligibility 2027 pending.",
+      "done": false
+    },
+    {
+      "id": "us-uva-mcs-apply",
+      "title": "University of Virginia MCS: бесплатная заявка",
+      "app": "uva-mcs-bolashak-2027",
+      "due": "2027-01-30",
+      "category": "Январь",
+      "priority": "P1",
+      "detail": "Проверить эквивалентность трёхлетнего AITU BSc и 2027 QS критерий «Болашак».",
+      "done": false
+    },
+    {
+      "id": "china-nju-pre-admission",
+      "title": "Nanjing University: выяснить pre-admission letter и CSC major",
+      "app": "nju-csc-type-a-2027",
+      "due": "2026-12-20",
+      "category": "Декабрь",
+      "priority": "P1",
+      "detail": "Основной выбор NJU; письмо уже отправлено. Получить ответ по English AI (085410) и одной специальности для NJU/SJTU/BIT.",
+      "done": false
+    },
+    {
+      "id": "china-csc-agency-3981",
+      "title": "CSC Type A Kazakhstan: заполнить Agency Number 3981",
+      "app": "csc-type-a-kz",
+      "due": "2027-01-15",
+      "category": "Январь",
+      "priority": "P1",
+      "detail": "ЦМП подтвердил 3981, 3 университета, 1 специальность; порядок: NJU → SJTU → BIT.",
       "done": false
     }
   ],
