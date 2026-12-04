@@ -106,7 +106,7 @@
     {
       "id": "mbzuai",
       "uni": "MBZUAI",
-      "program": "MSc Artificial Intelligence / Machine Learning — выбор в портале уточнить",
+      "program": "MSc in Artificial Intelligence — Machine Learning (Fall 2027)",
       "region": "Asia",
       "country": "ОАЭ",
       "track": "Machine Learning / Artificial Intelligence",
@@ -116,13 +116,13 @@
       "deadline": "2026-12-15",
       "deadlineKind": "official",
       "deadlineTime": "17:00 GST",
-      "fee": "AED 200 после screening exam; waiver по условиям",
+      "fee": "AED 200 после screening; waiver при выполнении условий (уточнить в приглашении)",
       "fund": "potential",
-      "funding": "MSc по умолчанию платный; финансирование — через вуз и научного руководителя, не автоматически",
+      "funding": "Исследовательская MSc: финансирование/стипендия MBZUAI — по условиям зачисления; итоговый статус гранта пока не подтверждён.",
       "link": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions/",
-      "action": "Срочно: выбрать ОДНУ исследовательскую MSc-программу, SOP, рекомендации, IELTS 7.5 и screening. Предварительное согласие руководителя не считать обязательным без требования программы.",
-      "risk": "Одна программа за цикл. Финансирование MSc не гарантировано при поступлении.",
-      "notes": "Результата IELTS пока нет; экзамен 27.11.2026.",
+      "action": "ДО 15.12.2026 (17:00 GST): загрузить CV PDF (MBZUAI-версия готова, загрузка не подтверждена), Enrollment Letter PDF (справка AITU имеется, загрузка не подтверждена), Academic Transcript PDF (объединить оригинал + английский перевод; обновлённый запросили в AITU), SOP PDF (написать), паспорт PDF. Фото и IELTS уже Uploaded. Убедиться в сохранении публикации Graph-RAG и данных двух рекомендателей (Nurlan Ismailov, Aoqian Zhang); их ссылки/письма от портала и фактическая отправка рекомендаций не подтверждены. После подачи пройти screening в назначенный срок и решить fee/waiver.",
+      "risk": "Дедлайн заявки 15.12.2026; сроки screening и рекомендаций проверять в приглашениях. Преподавателей предупреждали, но receipt рекомендаций не подтверждён; DOI публикации не работает — использовать URL издателя. CV нельзя считать Uploaded только потому, что PDF подготовлен.",
+      "notes": "05.12.2026 — пользователь показал MBZUAI Document Checklist: Uploaded = Photo with White Background, Proof of English Language Proficiency (IELTS 7.5). Status New = CV/Resume, English Bachelors Degree Certificate or Enrollment Letter, English Bachelors Degree Transcript (original + EN translation ONE PDF), Statement of Purpose, Valid Passport. Готов PDF CV MBZUAI с GPA 3.52/4.0, стажировка АФМ завершена Nov 2026; университетская справка имеется; обновлённый транскрипт запрошен в AITU. Рекомендатели: Nurlan Ismailov (AITU) и Aoqian Zhang (BIT), контакты даны и сообщения подготовлены/отправлены; подтверждения подачи писем в MBZUAI нет. Publication Graph-assisted RAG accepted (First Author), URL https://cajournal.kz/conf-paper.php?id=5&lang=en, DOI из предварительного сборника не работает. Preferred supervisors: Maxim Panov, Qirong Ho, Zhiqiang Shen. Application not marked Submitted.",
       "topics": [
         "ML",
         "AI",
@@ -136,15 +136,15 @@
       "english": {
         "ielts": 6.5,
         "moi": null,
-        "note": "Нужен на момент подачи",
-        "src": "secondary"
+        "note": "IELTS Academic 7.5; Proof of English uploaded in MBZUAI portal (user screenshot 04.12.2026)",
+        "src": "user-screenshot"
       },
       "cover": {
         "tuition": "cond",
         "living": "cond"
       },
       "emjm": false,
-      "verified": "2026-11-16"
+      "verified": "2026-12-05"
     },
     {
       "id": "deai",
@@ -2661,52 +2661,52 @@
     },
     {
       "id": "mb-program",
-      "title": "MBZUAI MSc: окончательно выбрать одну программу",
+      "title": "MBZUAI: выбрать MSc in Artificial Intelligence — Machine Learning",
       "app": "mbzuai",
       "due": "2026-11-30",
       "category": "Ноябрь",
       "priority": "P1",
-      "detail": "Выбрать один исследовательский MSc AI/ML/NLP в портале; не путать с платным Applied AI. Проверить правила 2027.",
-      "done": false
+      "detail": "Выбрана Machine Learning. Preferred supervisors: Maxim Panov, Qirong Ho, Zhiqiang Shen.",
+      "done": true
     },
     {
       "id": "mb-sop",
-      "title": "MBZUAI: написать и вычитать SOP с упором на исследовательский вклад",
-      "app": "mbzuai",
-      "due": "2026-12-05",
-      "category": "Декабрь",
-      "priority": "P1",
-      "detail": "Объяснить исследования Graph RAG и AMR, свой вклад и мотивы выбора направления; адаптировать к выбранной MSc.",
-      "done": false
-    },
-    {
-      "id": "mb-refs",
-      "title": "MBZUAI: согласовать 2 рекомендации и проверить приглашения",
-      "app": "mbzuai",
-      "due": "2026-12-03",
-      "category": "Декабрь",
-      "priority": "P1",
-      "detail": "Попросить BIT и преподавателя AITU; проверить требования портала и дедлайны рекомендателей.",
-      "done": false
-    },
-    {
-      "id": "mb-screen",
-      "title": "MBZUAI: изучить формат screening exam и платёж",
-      "app": "mbzuai",
-      "due": "2026-12-04",
-      "category": "Декабрь",
-      "priority": "P1",
-      "detail": "По текущим правилам AED 200 после screening; waiver при выполнении условий.",
-      "done": false
-    },
-    {
-      "id": "mb-submit",
-      "title": "MBZUAI: завершить и отправить MSc",
+      "title": "MBZUAI: написать и загрузить SOP (PDF)",
       "app": "mbzuai",
       "due": "2026-12-10",
       "category": "Декабрь",
       "priority": "P1",
-      "detail": "Внутренняя цель до 10 дек, официальный 15 дек.",
+      "detail": "Пока New в портале. Фокус: Reliable AI, Machine Learning, ML Systems, deep learning, публикация Graph-RAG; диплом по AMR как доказательство research skills, не будущей биоспециализации.",
+      "done": false
+    },
+    {
+      "id": "mb-refs",
+      "title": "MBZUAI: проверить отправку рекомендаций Ismailov / Zhang",
+      "app": "mbzuai",
+      "due": "2026-12-12",
+      "category": "Декабрь",
+      "priority": "P1",
+      "detail": "Указаны Nurlan Ismailov (AITU) и Aoqian Zhang (BIT). Контакты/сообщения подготовлены; подтвердить ссылку в обоих ящиках, приглашения и отправку рекомендаций через портал. Не отмечать done без подтверждения.",
+      "done": false
+    },
+    {
+      "id": "mb-screen",
+      "title": "MBZUAI: Screening Exam после подачи, затем fee/waiver",
+      "app": "mbzuai",
+      "due": "2026-12-15",
+      "category": "Декабрь",
+      "priority": "P1",
+      "detail": "Скрининг планируется после подачи по email приглашению. Не считать пройденным. Проверить точный экзаменационный срок и правила AED 200 / waiver.",
+      "done": false
+    },
+    {
+      "id": "mb-submit",
+      "title": "MBZUAI: загрузить 5 документов и подать заявку до 15.12",
+      "app": "mbzuai",
+      "due": "2026-12-15",
+      "category": "Декабрь",
+      "priority": "P1",
+      "detail": "Фото и IELTS Uploaded. Нужны: CV PDF (готов), Enrollment Letter PDF (справка AITU есть), Transcript PDF (оригинал+EN вместе; ждём новый), SOP PDF (готовить), Passport PDF; затем проверить рекомендации и Publication (Accepted, First Author, Venue Other).",
       "done": false
     },
     {
@@ -2991,13 +2991,13 @@
     },
     {
       "id": "refs-aitu",
-      "title": "Вторая академическая рекомендация: запросить преподавателя AITU",
+      "title": "MBZUAI: определён академический рекомендатель AITU",
       "app": "mbzuai",
       "due": "2026-12-04",
       "category": "Декабрь",
       "priority": "P1",
-      "detail": "Согласовать рекомендателя, отправить CV, транскрипт и тезисы личного вклада. Проверить требования каждого вуза.",
-      "done": false
+      "detail": "Нурлан Исмаилов выбран, сообщение подготовлено; проверка получения и отправки рекомендации — отдельная открытая задача mb-refs.",
+      "done": true
     },
     {
       "id": "polyu-song",
@@ -3405,6 +3405,56 @@
       "priority": "P2",
       "detail": "Письмо отправлено 04.12.2026 на szulxs@szu.edu.cn. Проверить full tuition, 1000 CNY/мес, accommodation/insurance, eligibility, отдельную стипендию, CSC Type A, список англоязычных CS/AI/DS программ и срок подачи. Не менять CSC Type A: NJU → SJTU → BIT.",
       "done": false
+    },
+    {
+      "id": "mb-cv-upload",
+      "title": "MBZUAI: загрузить обновлённое CV PDF",
+      "app": "mbzuai",
+      "due": "2026-12-09",
+      "category": "Декабрь",
+      "priority": "P1",
+      "detail": "Готова MBZUAI-версия CV GPA 3.52/4.0; в портале пока Status New, загрузка не подтверждена.",
+      "done": false
+    },
+    {
+      "id": "mb-enrollment-upload",
+      "title": "MBZUAI: загрузить Enrollment Letter AITU PDF",
+      "app": "mbzuai",
+      "due": "2026-12-09",
+      "category": "Декабрь",
+      "priority": "P1",
+      "detail": "Справка Certificate of Student Status (English) есть. Проверить Registration Status, Admission Date, Program Duration, Expected Graduation Date; загрузить.",
+      "done": false
+    },
+    {
+      "id": "mb-transcript-upload",
+      "title": "MBZUAI: загрузить транскрипт AITU (оригинал + перевод в одном PDF)",
+      "app": "mbzuai",
+      "due": "2026-12-11",
+      "category": "Декабрь",
+      "priority": "P1",
+      "detail": "Новый транскрипт запрошен на transcript@astanait.edu.kz. Проверить текущие оценки GPA 3.52, английский перевод; объединить в один PDF.",
+      "done": false
+    },
+    {
+      "id": "mb-passport-upload",
+      "title": "MBZUAI: загрузить действующий паспорт PDF",
+      "app": "mbzuai",
+      "due": "2026-12-09",
+      "category": "Декабрь",
+      "priority": "P1",
+      "detail": "Чёткая копия паспорта; при наличии дополнительных страниц включить их в один PDF. В портале пока New.",
+      "done": false
+    },
+    {
+      "id": "mb-photos-ielts",
+      "title": "MBZUAI: фото и IELTS уже загружены",
+      "app": "mbzuai",
+      "due": "2026-12-04",
+      "category": "Декабрь",
+      "priority": "P1",
+      "detail": "Подтверждено скриншотом чек-листа MBZUAI, обе позиции Status Uploaded.",
+      "done": true
     }
   ],
   "professors": [],
@@ -5531,7 +5581,7 @@
     "dashboardRelease": "v18",
     "dataVerified": "2026-11-28",
     "note": "Корея KAIST/GIST/Seoul Tech Scholarship/GKS в резерве (P3/Hold); не поднимать без запроса. Активные дедлайны и задачи для отложенных скрываются.",
-    "lastVerified": "2026-12-04"
+    "lastVerified": "2026-12-05"
   },
   "erasmus": [
     {
