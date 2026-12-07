@@ -1702,76 +1702,6 @@
       "verified": "2026-11-28"
     },
     {
-      "id": "tongji-csc-2027",
-      "uni": "Tongji University",
-      "program": "2027 Graduate CS / AI / Data Science — CSC High-Level Postgraduate",
-      "region": "Asia",
-      "country": "Китай",
-      "track": "Computer Science / AI (конкретную программу уточнить)",
-      "degree": "MSc",
-      "priority": "P1",
-      "status": "Researching",
-      "deadline": "2026-12-20",
-      "deadlineKind": "official",
-      "deadlineTime": "время окончания уточнить (Пекин UTC+8)",
-      "fee": "Проверить в правилах 2027",
-      "fund": "full",
-      "funding": "CSC High-Level Postgraduate: полная поддержка при присуждении гранта (обучение, проживание/жильё, страховка по условиям CSC)",
-      "link": "https://study.tongji.edu.cn/en/ADMISSION/Application_Information_Updates.htm",
-      "action": "Срочно проверить англоязычный CS/AI магистерский трек и подать на CSC High-Level Postgraduate до 20.12.2026.",
-      "risk": "CSC deadline 20.12.2026 отличается от сроков Shanghai Municipal Scholarship (20.03.2027). Требования программы, fee и наличие английского трека проверить.",
-      "notes": "Официальная страница Tongji: CSC High-Level Postgraduate Program и self-funded — 25.10–20.12.2026; отдельный конкурс Shanghai scholarship — 10.01–20.03.2027. Подтвердить выбор программы до подачи.",
-      "topics": [
-        "CS",
-        "AI",
-        "ML",
-        "DS"
-      ],
-      "evidence": "Tongji University official 2027 Application Information Updates",
-      "target": "2026-12-20",
-      "cover": {
-        "tuition": "yes",
-        "living": "yes"
-      },
-      "emjm": false,
-      "verified": "2026-12-02"
-    },
-    {
-      "id": "zju-csc-2027",
-      "uni": "Zhejiang University (ZJU)",
-      "program": "MSc Computer Science / AI — CSC Type B",
-      "region": "Asia",
-      "country": "Китай",
-      "track": "Computer Science / Artificial Intelligence — eligibility check",
-      "degree": "MSc",
-      "priority": "P1",
-      "status": "Researching",
-      "deadline": "2026-12-31",
-      "deadlineKind": "official",
-      "deadlineTime": "Пекин UTC+8; точное время проверить",
-      "fee": "Проверить",
-      "fund": "full",
-      "funding": "CSC Type B — полная стипендия при присуждении; зависит от соответствия выбранной программе",
-      "link": "https://iczu.zju.edu.cn/admissionsen/95467/list.htm",
-      "action": "Подобрать подходящую англоязычную MSc CS/AI в ZJU и отправить заявку CSC Type B до 31.12.2026.",
-      "risk": "Не путать дедлайн CSC Type B (31.12.2026) с обычной подачей и иными стипендиями ZJU в феврале–мае.",
-      "notes": "Дата Type B взята из официального graduate admissions 2027. Перед подачей проверить каталог English-taught Master’s 2027 и ограничения по CSC для конкретного трека.",
-      "topics": [
-        "AI",
-        "ML",
-        "CS",
-        "DS"
-      ],
-      "evidence": "Zhejiang University official 2027 Graduate Application Guide",
-      "target": "2026-12-31",
-      "cover": {
-        "tuition": "yes",
-        "living": "yes"
-      },
-      "emjm": false,
-      "verified": "2026-12-02"
-    },
-    {
       "id": "sjtu-csc-2027",
       "uni": "Shanghai Jiao Tong University (SJTU)",
       "program": "MSc Computer Science and Technology (081200) — CSC Type A, 2-й выбор; Type B отдельно",
@@ -2494,26 +2424,6 @@
       "confidence": "estimate",
       "app": "polimi",
       "note": "Исторически в июне; 2027/28 срок ещё не объявлен. Финансовые документы семьи/ISEEU."
-    },
-    {
-      "id": "c-tongji-csc27",
-      "date": "2026-12-20",
-      "title": "Tongji — CSC High-Level Postgraduate",
-      "type": "deadline",
-      "confidence": "official",
-      "time": "время уточнить",
-      "app": "tongji-csc-2027",
-      "note": "Дедлайн CSC Type B/High-Level; Shanghai scholarship позже."
-    },
-    {
-      "id": "c-zju-csc27",
-      "date": "2026-12-31",
-      "title": "Zhejiang University — CSC Type B",
-      "type": "deadline",
-      "confidence": "official",
-      "time": "время уточнить",
-      "app": "zju-csc-2027",
-      "note": "Официальный дедлайн Type B для 2027."
     },
     {
       "id": "c-bit-csc27-r1",
@@ -3259,26 +3169,6 @@
       "category": "2026-12",
       "priority": "P1",
       "detail": "Внутренний срок подготовки, не официальный дедлайн; факультет назначает конкретную дату.",
-      "done": false
-    },
-    {
-      "id": "tongji-csc-submit",
-      "title": "Tongji: заявка на CSC High-Level",
-      "app": "tongji-csc-2027",
-      "due": "2026-12-20",
-      "category": "2026-12",
-      "priority": "P1",
-      "detail": "Официальный дедлайн CSC, проверить английский CS/AI трек.",
-      "done": false
-    },
-    {
-      "id": "zju-csc-submit",
-      "title": "ZJU: CSC Type B",
-      "app": "zju-csc-2027",
-      "due": "2026-12-31",
-      "category": "2026-12",
-      "priority": "P1",
-      "detail": "Официальный дедлайн CSC Type B; проверить совместимость MSc программы.",
       "done": false
     },
     {
