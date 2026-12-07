@@ -2019,41 +2019,6 @@
       },
       "emjm": false,
       "verified": "2026-12-04"
-    },
-    {
-      "id": "szu-liyuan-2027",
-      "uni": "Shenzhen University (SZU)",
-      "program": "English-taught MSc Computer Science / Artificial Intelligence / Data Science — exact 2027 programme to confirm",
-      "region": "Asia",
-      "country": "Китай",
-      "track": "University Scholarship — Liyuan (separate from CSC Type A)",
-      "degree": "MSc",
-      "priority": "P2",
-      "status": "Researching",
-      "deadline": null,
-      "deadlineKind": "unconfirmed",
-      "deadlineTime": "2027 intake: official date not confirmed",
-      "fee": "CNY 400 — 2026 admissions reference; 2027 amount to confirm",
-      "fund": "potential",
-      "funding": "Liyuan International Scholarship (First Class): reported full tuition waiver + CNY 1,000/month. For 2027, eligibility, exact benefits, renewability and whether room/insurance are included require official written confirmation. Other SZU grants may be partial; not equivalent to fully funded CSC.",
-      "link": "https://en.szu.edu.cn/Admission/Graduate.htm",
-      "action": "Дождаться ответа на письмо в SZU International Admissions (szulxs@szu.edu.cn), уже отправленное 04.12.2026: Liyuan First Class для новых MSc в 2027, англоязычные CS/AI/DS программы, есть ли полноценное покрытие проживания, возможность CSC Type A. Не подавать/не оплачивать до подтверждения.",
-      "risk": "CSC Type A в Shenzhen University не подтверждён; НЕ включать SZU в тройку NJU → SJTU → BIT. Liyuan 2027 не подтверждена, 1000 CNY/мес может быть недостаточно для проживания в Шэньчжэне. Дедлайн и fee 2027 неизвестны.",
-      "notes": "Отдельная университетская стипендиальная дорожка Shenzhen University; не государственный CSC Type A и не Bolashak. Письмо 04.12.2026 отправлено пользователем в szulxs@szu.edu.cn с вопросами о Liyuan, других полноценных грантах и CSC Type A. Шэньчжэнь — отдельный университет, не PKU Shenzhen / Tsinghua SIGS.",
-      "topics": [
-        "AI",
-        "CS",
-        "ML",
-        "DS"
-      ],
-      "evidence": "SZU Graduate Admissions official portal (2026 prospectus as reference); 2027 scholarship terms awaiting email confirmation",
-      "target": null,
-      "cover": {
-        "tuition": "cond",
-        "living": "partial"
-      },
-      "emjm": false,
-      "verified": "2026-12-04"
     }
   ],
   "profile": {},
@@ -3394,16 +3359,6 @@
       "category": "Январь",
       "priority": "P1",
       "detail": "ЦМП подтвердил 3981, 3 университета, 1 специальность; порядок: NJU → SJTU → BIT.",
-      "done": false
-    },
-    {
-      "id": "szu-liyuan-email-reply",
-      "title": "Shenzhen University: дождаться ответа по Liyuan 2027 и English-taught MSc",
-      "app": "szu-liyuan-2027",
-      "due": null,
-      "category": "Ожидание ответа",
-      "priority": "P2",
-      "detail": "Письмо отправлено 04.12.2026 на szulxs@szu.edu.cn. Проверить full tuition, 1000 CNY/мес, accommodation/insurance, eligibility, отдельную стипендию, CSC Type A, список англоязычных CS/AI/DS программ и срок подачи. Не менять CSC Type A: NJU → SJTU → BIT.",
       "done": false
     },
     {
