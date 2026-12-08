@@ -231,47 +231,6 @@
       "verified": "2026-11-16"
     },
     {
-      "id": "ipcv",
-      "uni": "IPCVAI Erasmus Mundus",
-      "program": "Artificial Intelligence for Image Processing & Computer Vision",
-      "region": "Erasmus",
-      "country": "Европа",
-      "track": "Computer Vision / Deep Learning",
-      "degree": "EMJM",
-      "priority": "P1",
-      "status": "Researching",
-      "deadline": "2027-02-02",
-      "deadlineKind": "official",
-      "deadlineTime": "12:00 Paris",
-      "fee": "€0 по пути Erasmus Mundus; сверить в форме",
-      "fund": "full",
-      "funding": "Erasmus Mundus scholarship €1,400/мес и tuition — конкурс",
-      "link": "https://ipcv.eu/application-and-selection/apply-now/",
-      "action": "Europass CV, motivation ≤1000 слов, транскрипты, фото; рекомендации/видео на втором этапе.",
-      "risk": "IELTS 6.5 или подтверждённый MOI. Для выпускного курса диплом до начала обучения.",
-      "notes": "Окно 01.11.2026–02.02.2027. Видео и 2 письма — только на втором этапе.",
-      "topics": [
-        "CV",
-        "DL",
-        "AI",
-        "ML"
-      ],
-      "evidence": "Официальный IPCVAI call 2027–29",
-      "target": "2027-01-24",
-      "english": {
-        "ielts": 6.5,
-        "moi": true,
-        "note": "«English certificate or official university statement»",
-        "src": "official"
-      },
-      "cover": {
-        "tuition": "yes",
-        "living": "yes"
-      },
-      "emjm": true,
-      "verified": "2026-11-16"
-    },
-    {
       "id": "aiss",
       "uni": "AISS Erasmus Mundus",
       "program": "Artificial Intelligence for Sustainable Societies",
@@ -352,50 +311,6 @@
       },
       "emjm": false,
       "verified": "2026-11-16"
-    },
-    {
-      "id": "hkust",
-      "uni": "HKUST",
-      "program": "MPhil Computer Science and Engineering",
-      "region": "Hong Kong",
-      "country": "Гонконг",
-      "track": "AI / Computer Science Research",
-      "degree": "MPhil",
-      "priority": "P2",
-      "status": "Researching",
-      "deadline": "2027-06-01",
-      "deadlineKind": "official",
-      "deadlineTime": "",
-      "fee": "HK$180",
-      "fund": "studentship",
-      "funding": "Postgraduate Studentship HK$229 620/год (до 2 лет); обучение HK$49 500/год оплачивается из неё",
-      "link": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-cse",
-      "action": "Связаться с потенциальным руководителем, подготовить research plan и подать заранее.",
-      "risk": "Признание трёхлетнего бакалавриата и наличие места у руководителя требуют подтверждения.",
-      "notes": "Rolling admissions. Full-time MPhil — 2 года; HKPFS только для PhD. PGS покрывает обучение из стипендии.",
-      "topics": [
-        "AI",
-        "ML",
-        "NLP",
-        "CV",
-        "DL",
-        "CS"
-      ],
-      "evidence": "HKUST CSE official catalog 2027/28",
-      "target": null,
-      "english": {
-        "ielts": 6.5,
-        "minBand": 5.5,
-        "moi": true,
-        "note": "Одна попытка, home-test не принимается",
-        "src": "official"
-      },
-      "cover": {
-        "tuition": "partial",
-        "living": "yes"
-      },
-      "emjm": false,
-      "verified": "2026-11-22"
     },
     {
       "id": "polyu",
@@ -1205,40 +1120,6 @@
       }
     },
     {
-      "id": "ltstate",
-      "uni": "Госстипендия Литвы",
-      "program": "Lithuanian State Scholarship — магистратура (Education Exchanges Support Foundation)",
-      "region": "Scholarships",
-      "country": "Литва",
-      "track": "Любая магистратура в Литве",
-      "degree": "Scholarship",
-      "priority": "P2",
-      "status": "Researching",
-      "deadline": null,
-      "deadlineKind": "unconfirmed",
-      "deadlineTime": "",
-      "fee": "Бесплатно",
-      "fund": "partial",
-      "funding": "592 €/мес (8 базовых социальных сумм, 2026) + грант на обучение в пределах нормативной стоимости",
-      "link": "https://studyin.lt/scholarship/scholarships-for-full-time-master-degree-studies/",
-      "action": "После письма о зачислении (или предварительного) в литовский вуз подать отдельную заявку на госстипендию.",
-      "risk": "Не больше 10 стипендий на страну (всего 70). Нормативная стоимость может быть ниже платы VILNIUS TECH — разницу закрывает только стипендия вуза.",
-      "notes": "Казахстан в списке стран. Конкурс 2027 ещё не объявлен; в 2026 приём закрылся около 20 апреля (по данным агрегатора). Нужно письмо о зачислении или предварительном зачислении. Вместе с бесплатным обучением VILNIUS TECH даёт почти полное покрытие: жизнь в Вильнюсе ~500–750 €/мес.",
-      "topics": [
-        "AI",
-        "DS",
-        "CS"
-      ],
-      "evidence": "studyin.lt (2026), Vilnius University",
-      "target": null,
-      "cover": {
-        "tuition": "partial",
-        "living": "yes"
-      },
-      "emjm": false,
-      "verified": "2026-11-18"
-    },
-    {
       "id": "southampton",
       "uni": "University of Southampton",
       "program": "MSc Artificial Intelligence",
@@ -1737,74 +1618,6 @@
       "verified": "2026-12-04"
     },
     {
-      "id": "tsinghua-csc-2027",
-      "uni": "Tsinghua University",
-      "program": "MSc Computer Science / AI — CSC route (program-specific)",
-      "region": "Asia",
-      "country": "Китай",
-      "track": "Computer Science / Artificial Intelligence",
-      "degree": "MSc",
-      "priority": "P1",
-      "status": "Researching",
-      "deadline": null,
-      "deadlineKind": "unconfirmed",
-      "deadlineTime": "",
-      "fee": "Проверить по программе",
-      "fund": "full",
-      "funding": "Chinese Government Scholarship (CGS), при назначении может покрывать tuition, общежитие/выплату на жильё, stipend, страховку",
-      "link": "https://yz.tsinghua.edu.cn/en/info/1035/1583.htm",
-      "action": "Для CSC Tsinghua официально рекомендует завершить заявку к середине декабря 2026 (1-й раунд); ТОЧНЫЙ день и дедлайн зависят от факультета/программы. Проверить каталог MSc.",
-      "risk": "«Середина декабря» — рекомендация университета, НЕ универсальный формальный дедлайн. Не записывать 15.12 как подтверждённую дату.",
-      "notes": "Tsinghua 2027 Graduate Application Reminders: CSC applicants strongly advised to finish online application by mid-December 2026, first-round deadline; programme-specific dates in graduate catalog.",
-      "topics": [
-        "CS",
-        "AI",
-        "ML"
-      ],
-      "evidence": "Tsinghua 2027 Graduate Application Reminders",
-      "target": null,
-      "cover": {
-        "tuition": "cond",
-        "living": "cond"
-      },
-      "emjm": false,
-      "verified": "2026-12-02"
-    },
-    {
-      "id": "pku-csc-2027",
-      "uni": "Peking University (PKU)",
-      "program": "MSc Computer Science — CSC Type B (programme check)",
-      "region": "Asia",
-      "country": "Китай",
-      "track": "Computer Science / AI",
-      "degree": "MSc",
-      "priority": "P2",
-      "status": "Researching",
-      "deadline": null,
-      "deadlineKind": "unconfirmed",
-      "deadlineTime": "",
-      "fee": "Проверить по школе/программе",
-      "fund": "potential",
-      "funding": "CSC Type B / PKU scholarship; финансирование зависит от программы и присуждения",
-      "link": "https://isd.pku.edu.cn/en/detail.php?id=729",
-      "action": "Найти актуальную страницу CS MSc PKU 2027, уточнить доступность английского обучения и deadline конкретного факультета/CSC.",
-      "risk": "Общий календарь PKU не заменяет программу School of Computer Science; дедлайн CSC и английские требования могут различаться.",
-      "notes": "В PKU есть 2027 Graduate Application Guide, но конкретные детали CS MSc и CSC необходимо сверить с факультетом; не ставим дедлайн без проверки.",
-      "topics": [
-        "CS",
-        "AI",
-        "ML"
-      ],
-      "evidence": "Peking University 2027 graduate application and school-specific requirements",
-      "target": null,
-      "cover": {
-        "tuition": "cond",
-        "living": "cond"
-      },
-      "emjm": false,
-      "verified": "2026-12-02"
-    },
-    {
       "id": "jhu-ds-bolashak-2027",
       "uni": "Johns Hopkins University",
       "program": "MSE Data Science",
@@ -2098,14 +1911,6 @@
       "note": "Подготовить 2-минутное видео."
     },
     {
-      "id": "ipcvEuropass",
-      "name": "IPCVAI Europass CV",
-      "group": "Специальные",
-      "status": "missing",
-      "where": "",
-      "note": "Плюс motivation letter ≤1000 слов."
-    },
-    {
       "id": "fundFamily",
       "name": "Финансовые документы семьи для DSU / ER.GO / EDISU",
       "group": "Стипендии",
@@ -2217,16 +2022,6 @@
       "note": "€30, все файлы до дедлайна."
     },
     {
-      "id": "c-ipcv",
-      "date": "2027-02-02",
-      "title": "IPCVAI — Erasmus grant call",
-      "type": "deadline",
-      "confidence": "official",
-      "time": "12:00 Paris",
-      "app": "ipcv",
-      "note": "CV Europass, letter, transcript, etc."
-    },
-    {
       "id": "c-aiss",
       "date": "2027-02-02",
       "title": "AISS — final application deadline",
@@ -2245,16 +2040,6 @@
       "time": "",
       "app": "polyu",
       "note": "Вместе с общим PolyU Research call."
-    },
-    {
-      "id": "c-hkust",
-      "date": "2027-06-01",
-      "title": "HKUST — MPhil CSE final deadline",
-      "type": "deadline",
-      "confidence": "official",
-      "time": "",
-      "app": "hkust",
-      "note": "Rolling admission."
     },
     {
       "id": "c-codas-open",
@@ -2385,16 +2170,6 @@
       "time": "",
       "app": "vilniustech",
       "note": "В прошлом цикле приём открылся 5 января."
-    },
-    {
-      "id": "c-lt-state",
-      "date": "2027-04-20",
-      "title": "Госстипендия Литвы — ожидаемый дедлайн",
-      "type": "deadline",
-      "confidence": "provisional",
-      "time": "",
-      "app": "ltstate",
-      "note": "По циклу 2026; нужен pre-acceptance от вуза."
     },
     {
       "id": "c-vt-final",
@@ -2645,16 +2420,6 @@
       "done": false
     },
     {
-      "id": "ipcv-start",
-      "title": "IPCVAI: Europass CV и Motivation Letter",
-      "app": "ipcv",
-      "due": "2026-12-20",
-      "category": "Декабрь",
-      "priority": "P2",
-      "detail": "По этапам; видео и 2 LOR только при отборе в этап 2.",
-      "done": false
-    },
-    {
       "id": "pisa-start",
       "title": "Pisa: собрать PDF и проверить B2 / 180 ECTS",
       "app": "pisa",
@@ -2682,26 +2447,6 @@
       "category": "Контроль",
       "priority": "P1",
       "detail": "Таблица Referees подтверждает только добавление.",
-      "done": false
-    },
-    {
-      "id": "hk-wait",
-      "title": "PolyU / HKUST MPhil: уточнить признание 3-летнего бакалавриата AITU",
-      "app": "hkust",
-      "due": "2026-12-06",
-      "category": "Декабрь",
-      "priority": "P1",
-      "detail": "Запросить у graduate admissions признание 3-летнего диплома AITU, подготовить транскрипт и подтверждение ожидаемого выпуска.",
-      "done": false
-    },
-    {
-      "id": "hk-prof",
-      "title": "HKUST MPhil: выбрать 2–3 профессоров и подготовить письма",
-      "app": "hkust",
-      "due": "2026-12-12",
-      "category": "Декабрь",
-      "priority": "P2",
-      "detail": "Отдельный исследовательский MPhil; подбирать руководителей по RAG, ML и AI for health. Не HKPFS/PhD.",
       "done": false
     },
     {
@@ -2781,7 +2526,7 @@
       "due": "2026-11-25",
       "category": "Стратегия",
       "priority": "P1",
-      "detail": "Кандидаты: CoDaS, DEAI, EDISS, IPCVAI, AISS, InterMaths. Либо письменно уточнить у DEAI, действует ли декларация.",
+      "detail": "Кандидаты: CoDaS, DEAI, EDISS, AISS, InterMaths. Либо письменно уточнить у DEAI, действует ли декларация.",
       "done": false
     },
     {
@@ -2822,16 +2567,6 @@
       "category": "Подача",
       "priority": "P2",
       "detail": "Взнос €100. Письмо 1000–4000 знаков. Дедлайн стипендии ~20 апреля.",
-      "done": false
-    },
-    {
-      "id": "lt-state-apply",
-      "title": "Литва: подать на госстипендию после pre-acceptance",
-      "app": "ltstate",
-      "due": "2027-04-15",
-      "category": "Подача",
-      "priority": "P2",
-      "detail": "Отдельная заявка; лимит 10 мест на Казахстан.",
       "done": false
     },
     {
@@ -3159,16 +2894,6 @@
       "category": "2026-12",
       "priority": "P1",
       "detail": "Официальная дата не опубликована по состоянию на 02.12.2026; держать как контрольную дату, НЕ как дедлайн.",
-      "done": false
-    },
-    {
-      "id": "tsinghua-csc-check",
-      "title": "Tsinghua: уточнить 1-й раунд CSC до середины декабря",
-      "app": "tsinghua-csc-2027",
-      "due": "2026-12-10",
-      "category": "2026-12",
-      "priority": "P1",
-      "detail": "Внутренний срок подготовки, не официальный дедлайн; факультет назначает конкретную дату.",
       "done": false
     },
     {
@@ -5161,22 +4886,6 @@
       "sheet": "https://docs.google.com/spreadsheets/d/1hz8eqckP5rEzn7vZ1Sl4bsHENdJDEX2J9YxAcfizFh4/edit#gid=112"
     },
     {
-      "id": "b-112-116",
-      "country": "Гонконг",
-      "tier": "Reach",
-      "name": "HKUST — MSc in Artificial Intelligence",
-      "city": "Hong Kong (Clear Water Bay)",
-      "rank": "~44",
-      "requirements": "Бакалавриат в CS/CE или смежной области · IELTS — уточнить (ориентир 6.5)",
-      "deadline": "Раунд 1: 01.12.2026 · раунд 2: 01.03.2027",
-      "fee": "HK$400,000 за программу (2027/28) · подача ориентир HK$450",
-      "opportunities": "Курсы и практикум",
-      "professors": "Yangqiu Song (NLP, knowledge graphs); Qifeng Chen (CV)",
-      "list": "✓ Artificial Intelligence",
-      "verified": "✓ seng.hkust.edu.hk (09.11.2026)",
-      "sheet": "https://docs.google.com/spreadsheets/d/1hz8eqckP5rEzn7vZ1Sl4bsHENdJDEX2J9YxAcfizFh4/edit#gid=112"
-    },
-    {
       "id": "b-112-117",
       "country": "Гонконг",
       "tier": "Target",
@@ -5190,22 +4899,6 @@
       "professors": "Helen Meng (речевые технологии); Irwin King (ML)",
       "list": "✓ Computer Science",
       "verified": "Ориентир — подстраницы приёма не прочитаны",
-      "sheet": "https://docs.google.com/spreadsheets/d/1hz8eqckP5rEzn7vZ1Sl4bsHENdJDEX2J9YxAcfizFh4/edit#gid=112"
-    },
-    {
-      "id": "b-112-118",
-      "country": "Гонконг",
-      "tier": "Target",
-      "name": "HKUST — MSc in Big Data Technology",
-      "city": "Hong Kong (Clear Water Bay)",
-      "rank": "~44",
-      "requirements": "Бакалавриат в CS/CE/математике · IELTS — уточнить",
-      "deadline": "Раунд 1: 01.12.2026 · раунд 2: 01.03.2027",
-      "fee": "HK$350,000 за программу · скидка HK$13,000 с MicroMasters",
-      "opportunities": "Независимый проект с индустриальными партнёрами",
-      "professors": "Raymond Wong (data mining)",
-      "list": "✓ Big Data Technology (дословно)",
-      "verified": "✓ seng.hkust.edu.hk (09.11.2026)",
       "sheet": "https://docs.google.com/spreadsheets/d/1hz8eqckP5rEzn7vZ1Sl4bsHENdJDEX2J9YxAcfizFh4/edit#gid=112"
     },
     {
@@ -5530,40 +5223,6 @@
         "Нельзя считать MOI из Казахстана освобождением от IELTS."
       ],
       "url": "https://www.master-ediss.eu/admission/",
-      "emjm": true,
-      "verified": "2026-11-16"
-    },
-    {
-      "id": "ipcv",
-      "name": "IPCVAI",
-      "full": "Artificial Intelligence for Image Processing & Computer Vision",
-      "label": "Computer Vision + Deep Learning",
-      "deadline": "2027-02-02",
-      "time": "12:00 Paris",
-      "confidence": "official",
-      "secondary": "Второй этап — видео и два рекомендателя по запросу",
-      "fee": "€0 (EMJM route; проверить форму)",
-      "priority": "P1",
-      "chance": "Хорошее академическое совпадение; профильного CV-исследования пока меньше",
-      "fund": "Erasmus Mundus €1,400/мес. и tuition — конкурс",
-      "language": "B2, пример IELTS overall ≥6.5; MOI при полностью англоязычном бакалавриате",
-      "eligibility": "CS / Engineering / Mathematics / Physics, 180 ECTS или эквивалент; диплом до старта 2027.",
-      "docs": [
-        "Europass CV",
-        "Транскрипты и оригиналы/переводы",
-        "Справка о будущем выпуске (если ещё нет диплома)",
-        "Motivation Letter ≤1000 слов",
-        "IELTS или официальный MOI",
-        "Фото паспортного формата",
-        "Паспорт",
-        "После shortlist: мотивационное видео",
-        "После shortlist: 2 рекомендательных письма"
-      ],
-      "warnings": [
-        "После финального Submit правки могут быть невозможны.",
-        "Информация FAQ об отдельных дедлайнах иногда относится к прошлому набору — основной 2027 подтверждён на Apply Now."
-      ],
-      "url": "https://ipcv.eu/application-and-selection/apply-now/",
       "emjm": true,
       "verified": "2026-11-16"
     },
