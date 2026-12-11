@@ -17,9 +17,9 @@
       "fund": "potential",
       "funding": "Merit-Based International Scholarships 2027/28: tuition waiver, возможная годовая выплата до €10k gross (не каждый тип); DSU — отдельная need-based схема.",
       "link": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/deadlines",
-      "action": "Заявка MSc CSE подана и оплачена 01.12.2026; подать отдельную Merit-Based International Scholarship до 15.12.2026 12:00 CET; затем отслеживать решение IAO.",
-      "risk": "Merit scholarship НЕ назначается автоматически: отдельная анкета до 15.12.2026 12:00 CET. DSU 2027/28 — ждать летний конкурс и готовить семейные финансовые документы/ISEEU parificato.",
-      "notes": "Подтверждено официальным Application receipt PoliMi от 01.12.2026: MSc Computer Science and Engineering, Milano Leonardo, 1st semester 2027/28; €50 application fee оплачено через pagoPA (€1.70 комиссия). Две позиции CSE в квитанции; AI T2I — основной выбранный учебный план. Merit: отдельная анкета без доплаты, условия 2027/28; DSU — отдельный нужда-ориентированный конкурс (обычно июнь), следить за совместимостью двух грантов.",
+      "action": "MSc CSE (AI) подана и оплачена 01.12.2026. Merit-Based International Scholarship 2027/28 — подана (со слов заявителя, 11.12.2026); сохранить подтверждение отправки и следить за решением IAO и письмами PoliMi. DSU 2027/28 — отдельный будущий конкурс.",
+      "risk": "Merit-заявка отмечена как поданная со слов заявителя; квитанция scholarship submission отдельно не проверена. Merit может покрывать tuition, но годовая выплата зависит от типа гранта и не гарантирует полные расходы на жизнь. DSU — отдельный конкурс, проверить совместимость.",
+      "notes": "Подтверждено официальным Application receipt PoliMi от 01.12.2026: MSc Computer Science and Engineering, Milano Leonardo, 1st semester 2027/28; €50 application fee оплачено через pagoPA (€1.70 комиссия). Две позиции CSE в квитанции; AI T2I — основной выбранный учебный план. Merit: отдельная анкета без доплаты, условия 2027/28; DSU — отдельный нужда-ориентированный конкурс (обычно июнь), следить за совместимостью двух грантов. | 11.12.2026: заявитель сообщил, что отдельная заявка Merit-Based International Scholarship уже подана; требуется сохранить receipt/скриншот статуса. Ожидание scholarship selection; повторная подача не требуется.",
       "topics": [
         "AI",
         "ML",
@@ -33,7 +33,7 @@
         "living": "cond"
       },
       "emjm": false,
-      "verified": "2026-12-01"
+      "verified": "2026-12-11"
     },
     {
       "id": "glasgow",
@@ -120,9 +120,9 @@
       "fund": "potential",
       "funding": "Исследовательская MSc: финансирование/стипендия MBZUAI — по условиям зачисления; итоговый статус гранта пока не подтверждён.",
       "link": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions/",
-      "action": "ДО 15.12.2026 (17:00 GST): загрузить CV PDF (MBZUAI-версия готова, загрузка не подтверждена), Enrollment Letter PDF (справка AITU имеется, загрузка не подтверждена), Academic Transcript PDF (объединить оригинал + английский перевод; обновлённый запросили в AITU), SOP PDF (написать), паспорт PDF. Фото и IELTS уже Uploaded. Убедиться в сохранении публикации Graph-RAG и данных двух рекомендателей (Nurlan Ismailov, Aoqian Zhang); их ссылки/письма от портала и фактическая отправка рекомендаций не подтверждены. После подачи пройти screening в назначенный срок и решить fee/waiver.",
+      "action": "До 15.12.2026 17:00 GST: завершить и отправить заявку (план пользователя — 11.12). CV и SOP PDF готовы, но загрузки и финальный Submit пока не подтверждены; проверить паспорт, enrollment letter, оригинал+перевод транскрипта, публикацию CASJ, двух рекомендателей. Admissions 10.12 подтвердили: приглашения рекомендателям отправляются ТОЛЬКО ПОСЛЕ Submit. После Submit контролировать письма Ismailov/Zhang и screening (в течение 10 дней после подачи согласно ответу MBZUAI).",
       "risk": "Дедлайн заявки 15.12.2026; сроки screening и рекомендаций проверять в приглашениях. Преподавателей предупреждали, но receipt рекомендаций не подтверждён; DOI публикации не работает — использовать URL издателя. CV нельзя считать Uploaded только потому, что PDF подготовлен.",
-      "notes": "05.12.2026 — пользователь показал MBZUAI Document Checklist: Uploaded = Photo with White Background, Proof of English Language Proficiency (IELTS 7.5). Status New = CV/Resume, English Bachelors Degree Certificate or Enrollment Letter, English Bachelors Degree Transcript (original + EN translation ONE PDF), Statement of Purpose, Valid Passport. Готов PDF CV MBZUAI с GPA 3.52/4.0, стажировка АФМ завершена Nov 2026; университетская справка имеется; обновлённый транскрипт запрошен в AITU. Рекомендатели: Nurlan Ismailov (AITU) и Aoqian Zhang (BIT), контакты даны и сообщения подготовлены/отправлены; подтверждения подачи писем в MBZUAI нет. Publication Graph-assisted RAG accepted (First Author), URL https://cajournal.kz/conf-paper.php?id=5&lang=en, DOI из предварительного сборника не работает. Preferred supervisors: Maxim Panov, Qirong Ho, Zhiqiang Shen. Application not marked Submitted.",
+      "notes": "05.12.2026 — пользователь показал MBZUAI Document Checklist: Uploaded = Photo with White Background, Proof of English Language Proficiency (IELTS 7.5). Status New = CV/Resume, English Bachelors Degree Certificate or Enrollment Letter, English Bachelors Degree Transcript (original + EN translation ONE PDF), Statement of Purpose, Valid Passport. Готов PDF CV MBZUAI с GPA 3.52/4.0, стажировка АФМ завершена Nov 2026; университетская справка имеется; обновлённый транскрипт запрошен в AITU. Рекомендатели: Nurlan Ismailov (AITU) и Aoqian Zhang (BIT), контакты даны и сообщения подготовлены/отправлены; подтверждения подачи писем в MBZUAI нет. Publication Graph-assisted RAG accepted (First Author), URL https://cajournal.kz/conf-paper.php?id=5&lang=en, DOI из предварительного сборника не работает. Preferred supervisors: Maxim Panov, Qirong Ho, Zhiqiang Shen. Application not marked Submitted. | 10.12.2026 Admissions ответили: ссылки рекомендателям отправляются автоматически после финальной отправки заявки; ждать загрузки рекомендаций перед Submit не нужно. 11.12 пользователь планирует завершить подачу сегодня, но submission ещё не подтвержден.",
       "topics": [
         "ML",
         "AI",
@@ -144,7 +144,7 @@
         "living": "cond"
       },
       "emjm": false,
-      "verified": "2026-12-05"
+      "verified": "2026-12-11"
     },
     {
       "id": "deai",
@@ -2184,12 +2184,12 @@
     {
       "id": "polimi-merit-deadline-2027",
       "date": "2026-12-15",
-      "title": "PoliMi — Merit-Based Scholarship 2027/28: отдельная анкета",
-      "type": "deadline",
+      "title": "PoliMi — Merit scholarship: проверить подтверждение уже поданной заявки",
+      "type": "reminder",
       "confidence": "official",
       "time": "12:00 CET",
       "app": "polimi",
-      "note": "Срок подачи отдельной анкеты; не путать с уже оплаченной MSc-заявкой. 16:00 Астана."
+      "note": "Пользователь сообщил о подаче до дедлайна; сохранить подтверждение. Официальный дедлайн конкурса 15.12, 12:00 CET."
     },
     {
       "id": "polimi-dsu-check-2027",
@@ -2336,7 +2336,7 @@
       "due": "2026-12-12",
       "category": "Декабрь",
       "priority": "P1",
-      "detail": "Указаны Nurlan Ismailov (AITU) и Aoqian Zhang (BIT). Контакты/сообщения подготовлены; подтвердить ссылку в обоих ящиках, приглашения и отправку рекомендаций через портал. Не отмечать done без подтверждения.",
+      "detail": "Указаны Nurlan Ismailov и Aoqian Zhang. Официальный ответ MBZUAI 10.12: ссылки придут только ПОСЛЕ подачи заявки. После Submit попросить обоих проверить Inbox/Spam и загрузить рекомендацию как можно скорее; отдельный дедлайн рекомендаций не подтверждён.",
       "done": false
     },
     {
@@ -2858,13 +2858,13 @@
     },
     {
       "id": "polimi-merit-2027",
-      "title": "PoliMi: отправить отдельную заявку Merit-Based International Scholarships 2027/28",
+      "title": "PoliMi: отдельная заявка Merit-Based International Scholarships 2027/28 подана",
       "app": "polimi",
-      "due": "2026-12-15",
+      "due": "2026-12-11",
       "category": "Декабрь",
       "priority": "P1",
-      "detail": "СРОЧНО. Online Services → Benefits and Agreements → Economic Benefits → Scholarships for International Master of Science Students a.y. 2027/28. Подать и сохранить scholarship receipt до 15.12.2026 12:00 CET (16:00 Астана). Отдельного application fee нет. MSc Early Bird оплачена 01.12.2026; IELTS 7.5 уже загружен (языковой дедлайн 04.03.2027). Проверить вопросы/поля формы и официальный 2027/28 Call.",
-      "done": false
+      "detail": "Отмечено выполненным по сообщению пользователя от 11.12.2026. Рекомендуется сохранить confirmation/receipt и проверить статус в Online Services; результаты IAO ожидать по официальным каналам.",
+      "done": true
     },
     {
       "id": "polimi-dsu-documents-2027",
