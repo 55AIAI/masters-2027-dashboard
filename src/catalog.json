@@ -1252,18 +1252,18 @@
       "country": "Великобритания",
       "track": "AI / Data Science",
       "degree": "MSc",
-      "priority": "P3",
-      "status": "Hold",
+      "priority": "P2",
+      "status": "Researching",
       "deadline": null,
       "deadlineKind": "unconfirmed",
       "deadlineTime": "",
-      "fee": "£0 (для рассматриваемой taught postgraduate заявки; подтвердить в портале)",
+      "fee": "£0 — подтвердить для MSc Artificial Intelligence в портале",
       "fund": "potential",
       "funding": "£7 000 regional award не включает Казахстан; искать внешнее финансирование.",
       "link": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/artificial-intelligence-msc",
-      "action": "Выяснить индивидуальный дедлайн MSc Artificial Intelligence и подать раньше срока стипендии.",
+      "action": "Подать на MSc Artificial Intelligence бесплатно, запросить официальный deadline для international applicants, проверить scholarship.",
       "risk": "2:1 = GPA 3.0/4.0; обычно бакалавриат 4–6 лет. Дедлайн общий для визовых заявителей.",
-      "notes": "Осень 2027. Индивидуальный дедлайн MSc Artificial Intelligence не подтверждён; ранее указанный 26.08.2027 не считать официальным.",
+      "notes": "September 2027 intake открыт. Точный deadline MSc AI на 2027 не опубликован/не подтверждён; не переносить общие сроки предыдущего цикла.",
       "topics": [
         "AI",
         "ML",
@@ -1284,7 +1284,7 @@
       },
       "emjm": false,
       "verified": "2026-12-18",
-      "paused": true
+      "paused": false
     },
     {
       "id": "liverpool",
@@ -1294,24 +1294,24 @@
       "country": "Великобритания",
       "track": "AI / Data Science",
       "degree": "MSc",
-      "priority": "P3",
-      "status": "Hold",
+      "priority": "P2",
+      "status": "Researching",
       "deadline": "2027-08-23",
       "deadlineKind": "official",
       "deadlineTime": "",
-      "fee": "£0",
+      "fee": "£0 (после offer может потребоваться deposit)",
       "fund": "potential",
       "funding": "Excellence Scholarship £7 000, First Class (Казахстан GPA 3.75).",
-      "link": "https://www.liverpool.ac.uk/courses/advanced-data-science-and-artificial-intelligence-msc/2027",
+      "link": "https://www.liverpool.ac.uk/courses/advanced-data-science-and-artificial-intelligence-msc/2027/in",
       "action": "Проверить признание диплома и условия финансирования, подготовить заявку.",
       "risk": "Для Казахстана стандартно 4-летний диплом и GPA 2.9; уточнить признание трёхлетнего диплома.",
-      "notes": "MSc Advanced Data Science and Artificial Intelligence (не conversion). Срок 23.08.2027 — проверить при подаче.",
+      "notes": "September 2027; international deadline 23.08.2027. Для выпускников Computer Science, не conversion. Подача бесплатная.",
       "topics": [
         "AI",
         "ML",
         "DS"
       ],
-      "evidence": "Официальные страницы университета",
+      "evidence": "Официальная страница Liverpool 2027 intake",
       "target": null,
       "cover": {
         "tuition": "partial",
@@ -1319,7 +1319,7 @@
       },
       "emjm": false,
       "verified": "2026-12-18",
-      "paused": true
+      "paused": false
     },
     {
       "id": "nu",
@@ -1772,7 +1772,7 @@
       "status": "Researching",
       "fund": "potential",
       "funding": "«Болашак»: университет в списке 2026, конкретную программу и eligibility на 2027 необходимо подтвердить; финансирование не гарантировано.",
-      "deadlineKind": "verify",
+      "deadlineKind": "official",
       "deadlineTime": "",
       "topics": [
         "AI",
@@ -1790,14 +1790,15 @@
       "uni": "New York University — Tandon",
       "program": "MS Computer Science",
       "deadline": "2027-02-15",
-      "fee": "Fee waiver code TANDONBKLYN — предоставлен пользователем; проверить применение к Fall 2027 до отправки",
+      "fee": "Application fee — проверить; персональный fee waiver code сохранён вне публичного описания",
       "link": "https://engineering.nyu.edu/academics/programs/computer-science-ms",
-      "action": "Создать Fall 2027 MS CS application, ввести TANDONBKLYN в поле promo/application fee waiver code и проверить итог $0 до submit. Подтвердить сроки, признание 3-летнего AITU BSc и Bolashak 2027.",
-      "risk": "Работоспособность кода TANDONBKLYN и его применимость к программе/набору не подтверждены официально. Не платить до проверки кода. Bolashak 2027 pending.",
-      "notes": "18.12.2026 пользователь предоставил fee-waiver promo code TANDONBKLYN. Не считать waiver одобренным до подтверждения в портале. Университет отмечен в списке «Болашак» 2026, применимость 2027 требует проверки.",
-      "evidence": "Код сообщён пользователем 18.12.2026; перечень «Болашак» 2026; сроки требуют проверки",
+      "action": "Подать MS Computer Science Fall 2027 до 15.02.2027. Fee waiver code, ранее предоставленный пользователем, проверить в портале, не публиковать код на сайте. Уточнить у admissions применимость extended 15.03 к Fall 2027.",
+      "risk": "Возможно продление до 15.03, но год набора не подтверждён; ориентироваться на 15.02. Полное финансирование не подтверждено. Подтвердить признание 3-летнего бакалавриата.",
+      "notes": "18.12.2026 пользователь предоставил fee-waiver promo code TANDONBKLYN. Не считать waiver одобренным до подтверждения в портале. Университет отмечен в списке «Болашак» 2026, применимость 2027 требует проверки. | По официальной странице MS CS: Fall priority 01.12.2026 (прошёл); general 15.02.2027. Общая страница дедлайнов показывает extended 15.03 без однозначного указания цикла — не полагаться на продление для Fall 2027 до подтверждения.",
+      "evidence": "Официальная NYU Tandon MS CS: https://engineering.nyu.edu/academics/programs/computer-science-ms; общая deadlines: https://engineering.nyu.edu/admissions/graduate/apply/application-deadlines",
       "target": "2027-02-15",
-      "bolashakRoute": "Bolashak 2027 — eligibility pending"
+      "bolashakRoute": "Bolashak 2027 — eligibility pending",
+      "paused": false
     },
     {
       "region": "North America",
@@ -2780,11 +2781,11 @@
     {
       "id": "c-nyu-tandon-2027",
       "date": "2027-02-15",
-      "title": "NYU Tandon — MS CS (проверить дедлайн)",
+      "title": "NYU Tandon — MS Computer Science, Fall 2027",
       "type": "deadline",
-      "confidence": "verify",
+      "confidence": "official",
       "app": "nyu-tandon-mscs-bolashak-2027",
-      "note": "Fee waiver code TANDONBKLYN (со слов пользователя), нужно проверить в портале."
+      "note": "General deadline 15.02.2027. Priority 01.12.2026 прошёл. На общей странице есть недатированное extension 15.03 — уточнить применимость."
     },
     {
       "id": "c-georgetown-dsa-2027",
@@ -2914,6 +2915,26 @@
       "time": "",
       "app": "paris-saclay-dkai",
       "note": "Может отличаться для подачи через INCEPTION."
+    },
+    {
+      "id": "c-sheffield-ai-verify-2027",
+      "date": "2027-01-15",
+      "title": "Sheffield — выяснить точный дедлайн MSc AI",
+      "type": "task",
+      "confidence": "verify",
+      "app": "sheffield",
+      "time": "",
+      "note": "Это дата личной задачи, НЕ deadline университета. 2027 course открыт, точный срок не подтверждён."
+    },
+    {
+      "id": "c-nyu-priority-2027",
+      "date": "2026-12-01",
+      "title": "NYU Tandon — MS CS priority consideration",
+      "type": "deadline",
+      "confidence": "official",
+      "app": "nyu-tandon-mscs-bolashak-2027",
+      "time": "",
+      "note": "Priority deadline 01.12.2026 прошёл; general 15.02.2027."
     }
   ],
   "tasks": [
@@ -5776,7 +5797,7 @@
     "bolashakSheetLastEdited": "2026-11-09",
     "sourceProfileMismatch": true,
     "verifiedEitDate": "2026-11-13",
-    "dashboardRelease": "v19",
+    "dashboardRelease": "v20",
     "dataVerified": "2026-12-18",
     "note": "Корея KAIST/GIST/Seoul Tech Scholarship/GKS в резерве (P3/Hold); не поднимать без запроса. Активные дедлайны и задачи для отложенных скрываются.",
     "lastVerified": "2026-12-18"
