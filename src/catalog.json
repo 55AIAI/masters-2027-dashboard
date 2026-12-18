@@ -898,16 +898,16 @@
       "degree": "MSc",
       "priority": "P2",
       "status": "Researching",
-      "deadline": "2027-03-30",
+      "deadline": "2027-03-31",
       "deadlineKind": "official",
       "deadlineTime": "",
-      "fee": "€0 (подача бесплатна); депозит £1 500 при offer",
+      "fee": "Не подтверждено для School of Informatics (другая программа вуза £60)",
       "fund": "potential",
       "funding": "Spärck AI и внешние стипендии",
       "link": "https://study.ed.ac.uk/programmes/postgraduate-taught/107-artificial-intelligence",
-      "action": "Сверить дедлайны / scholarships.",
+      "action": "Подать в первый раунд до 31.03.2027; проверить fee и документы на официальной странице.",
       "risk": "",
-      "notes": "Решения в течение ~8 недель, до 31 мая. Нужен эквивалент UK 2:1 и 30 ECTS математики (включая теорию вероятностей и статистику).",
+      "notes": "School of Informatics: 1-й раунд 31.03.2027; 2-й раунд 31.05.2027. Стоимость подачи именно на MSc AI проверить.",
       "topics": [
         "AI",
         "NLP",
@@ -921,7 +921,7 @@
         "living": "no"
       },
       "emjm": false,
-      "verified": "2026-11-16",
+      "verified": "2026-12-18",
       "english": {
         "ielts": 7,
         "minBand": 6,
@@ -1138,7 +1138,7 @@
       "link": "https://www.southampton.ac.uk/courses/artificial-intelligence-masters-msc",
       "action": "Проверить признание диплома и условия финансирования, подготовить заявку.",
       "risk": "2:1; эквивалент казахстанского GPA и признание диплома уточнить.",
-      "notes": "Набор September 2027; полное финансирование не подтверждено. | Пауза 28.11.2026: резерв, не удалено; восстановить при появлении полного финансирования/подтверждении eligibility. Допуск через Bolashak зависит от утверждённого перечня вузов на 2027, не делать окончательный вывод только по QS Subject.",
+      "notes": "На осень 2027 бесплатно подать на taught postgraduate. Важно проверить стипендии заранее.",
       "topics": [
         "AI",
         "ML",
@@ -1158,7 +1158,7 @@
         "living": "no"
       },
       "emjm": false,
-      "verified": "2026-11-22",
+      "verified": "2026-12-18",
       "paused": true
     },
     {
@@ -1178,9 +1178,9 @@
       "fund": "potential",
       "funding": "Global Merit / Talent / Excellence £5 000–8 000; конкурс/условия.",
       "link": "https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/artificial-intelligence-msc/",
-      "action": "Проверить признание диплома и условия финансирования, подготовить заявку.",
+      "action": "Подать бесплатно пораньше (желательно до апреля 2027) и проверить критерии Global Merit Scholarship.",
       "risk": "2:1: GPA 3.33/4.0 для Казахстана.",
-      "notes": "Набор September 2027; полное финансирование не подтверждено.",
+      "notes": "Осень 2027. Application fee £0. Global Merit Scholarship £5,000 — отдельные условия; подать раньше общего дедлайна.",
       "topics": [
         "AI",
         "ML",
@@ -1200,7 +1200,7 @@
         "living": "no"
       },
       "emjm": false,
-      "verified": "2026-11-22"
+      "verified": "2026-12-18"
     },
     {
       "id": "sussex",
@@ -1254,16 +1254,16 @@
       "degree": "MSc",
       "priority": "P3",
       "status": "Hold",
-      "deadline": "2027-08-26",
-      "deadlineKind": "official",
+      "deadline": null,
+      "deadlineKind": "unconfirmed",
       "deadlineTime": "",
-      "fee": "£0",
+      "fee": "£0 (для рассматриваемой taught postgraduate заявки; подтвердить в портале)",
       "fund": "potential",
       "funding": "£7 000 regional award не включает Казахстан; искать внешнее финансирование.",
       "link": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/artificial-intelligence-msc",
-      "action": "Проверить признание диплома и условия финансирования, подготовить заявку.",
+      "action": "Выяснить индивидуальный дедлайн MSc Artificial Intelligence и подать раньше срока стипендии.",
       "risk": "2:1 = GPA 3.0/4.0; обычно бакалавриат 4–6 лет. Дедлайн общий для визовых заявителей.",
-      "notes": "Набор September 2027; полное финансирование не подтверждено. | Пауза 28.11.2026: резерв, не удалено; восстановить при появлении полного финансирования/подтверждении eligibility. Допуск через Bolashak зависит от утверждённого перечня вузов на 2027, не делать окончательный вывод только по QS Subject.",
+      "notes": "Осень 2027. Индивидуальный дедлайн MSc Artificial Intelligence не подтверждён; ранее указанный 26.08.2027 не считать официальным.",
       "topics": [
         "AI",
         "ML",
@@ -1283,7 +1283,7 @@
         "living": "no"
       },
       "emjm": false,
-      "verified": "2026-11-22",
+      "verified": "2026-12-18",
       "paused": true
     },
     {
@@ -1305,7 +1305,7 @@
       "link": "https://www.liverpool.ac.uk/courses/advanced-data-science-and-artificial-intelligence-msc/2027",
       "action": "Проверить признание диплома и условия финансирования, подготовить заявку.",
       "risk": "Для Казахстана стандартно 4-летний диплом и GPA 2.9; уточнить признание трёхлетнего диплома.",
-      "notes": "Набор September 2027; полное финансирование не подтверждено. | Пауза 28.11.2026: резерв, не удалено; восстановить при появлении полного финансирования/подтверждении eligibility. Допуск через Bolashak зависит от утверждённого перечня вузов на 2027, не делать окончательный вывод только по QS Subject.",
+      "notes": "MSc Advanced Data Science and Artificial Intelligence (не conversion). Срок 23.08.2027 — проверить при подаче.",
       "topics": [
         "AI",
         "ML",
@@ -1318,7 +1318,7 @@
         "living": "no"
       },
       "emjm": false,
-      "verified": "2026-11-22",
+      "verified": "2026-12-18",
       "paused": true
     },
     {
@@ -1489,13 +1489,13 @@
       "deadline": null,
       "deadlineKind": "unconfirmed",
       "deadlineTime": "",
-      "fee": "Проверить в Inception, обычно без взноса",
+      "fee": "Проверить маршрут подачи; обычно без application fee",
       "fund": "potential",
       "funding": "Конкурс на IDEX или другие гранты; IDEX не гарантирован. «Болашак» — только при подтверждении перечня 2027.",
       "link": "https://ai-master.lisn.upsaclay.fr/admissions/details-about-the-application/",
-      "action": "Проверить Inception и 2027 окно подачи, M1/M2 entry с 3-летним бакалавриатом AITU, eligibility IDEX и требования Campus France для Казахстана.",
+      "action": "Уточнить портал INCEPTION/MonMaster и сроки для гражданина Казахстана.",
       "risk": "2027 дедлайн не объявлен; IDEX конкурсная и не обязательно покрывает весь бюджет; M1/M2 могут иметь разные требования.",
-      "notes": "Активная группа «Болашак — вне Великобритании». Официальная страница прямо говорит, что даты 2026 лишь ориентир для 2027. Уточнить подачу через Inception, eligibility IDEX, Campus France.",
+      "notes": "M1 Artificial Intelligence: даты INCEPTION 2027 не подтверждены; не переносить сроки 2026.",
       "topics": [
         "AI",
         "ML",
@@ -1510,7 +1510,7 @@
         "living": "cond"
       },
       "emjm": false,
-      "verified": "2026-11-28"
+      "verified": "2026-12-18"
     },
     {
       "id": "tum-informatics",
@@ -1834,6 +1834,414 @@
       "evidence": "Письмо Graduate Admissions Georgetown, предоставленное пользователем",
       "target": "2027-02-15",
       "bolashakRoute": "Bolashak 2027 — eligibility pending"
+    },
+    {
+      "region": "UK",
+      "country": "Великобритания",
+      "track": "AI / Data Science",
+      "degree": "MSc",
+      "priority": "P2",
+      "status": "Researching",
+      "deadlineKind": "estimated",
+      "deadlineTime": "",
+      "fund": "potential",
+      "funding": "Университетские и внешние стипендии; полное покрытие не подтверждено.",
+      "action": "Проверить требования трёхлетнего бакалавриата AITU, IELTS/MOI и funding; подготовить заявку.",
+      "risk": "Полное финансирование проживания не подтверждено; стипендии могут иметь более ранние дедлайны.",
+      "notes": "Общий дедлайн для международных taught applicants: 01.09.2027; подтвердить на странице конкретной программы.",
+      "topics": [
+        "AI",
+        "ML",
+        "DS"
+      ],
+      "evidence": "Официальная страница программы; отдельные параметры требуют перепроверки",
+      "target": null,
+      "cover": {
+        "tuition": "partial",
+        "living": "no"
+      },
+      "emjm": false,
+      "verified": "2026-12-18",
+      "id": "qmul-ds",
+      "uni": "Queen Mary University of London",
+      "program": "MSc Data Science",
+      "deadline": "2027-09-01",
+      "fee": "£0",
+      "link": "https://www.qmul.ac.uk/postgraduate/taught/"
+    },
+    {
+      "region": "UK",
+      "country": "Великобритания",
+      "track": "AI / Data Science",
+      "degree": "MSc",
+      "priority": "P2",
+      "status": "Researching",
+      "deadlineKind": "official",
+      "deadlineTime": "",
+      "fund": "potential",
+      "funding": "Университетские и внешние стипендии; полное покрытие не подтверждено.",
+      "action": "Проверить требования трёхлетнего бакалавриата AITU, IELTS/MOI и funding; подготовить заявку.",
+      "risk": "Полное финансирование проживания не подтверждено; стипендии могут иметь более ранние дедлайны.",
+      "notes": "School of Informatics: первый раунд 31.03.2027; второй 31.05.2027.",
+      "topics": [
+        "AI",
+        "ML",
+        "DS"
+      ],
+      "evidence": "Официальная страница программы; отдельные параметры требуют перепроверки",
+      "target": null,
+      "cover": {
+        "tuition": "partial",
+        "living": "no"
+      },
+      "emjm": false,
+      "verified": "2026-12-18",
+      "id": "edinburgh-ds",
+      "uni": "University of Edinburgh",
+      "program": "MSc Data Science",
+      "deadline": "2027-03-31",
+      "fee": "Проверить в портале MSc Data Science",
+      "link": "https://study.ed.ac.uk/"
+    },
+    {
+      "region": "UK",
+      "country": "Великобритания",
+      "track": "AI / Data Science",
+      "degree": "MSc",
+      "priority": "P2",
+      "status": "Researching",
+      "deadlineKind": "official",
+      "deadlineTime": "",
+      "fund": "potential",
+      "funding": "Университетские и внешние стипендии; полное покрытие не подтверждено.",
+      "action": "Проверить требования трёхлетнего бакалавриата AITU, IELTS/MOI и funding; подготовить заявку.",
+      "risk": "Полное финансирование проживания не подтверждено; стипендии могут иметь более ранние дедлайны.",
+      "notes": "School of Informatics: первый раунд 31.03.2027; второй 31.05.2027.",
+      "topics": [
+        "AI",
+        "ML",
+        "DS"
+      ],
+      "evidence": "Официальная страница программы; отдельные параметры требуют перепроверки",
+      "target": null,
+      "cover": {
+        "tuition": "partial",
+        "living": "no"
+      },
+      "emjm": false,
+      "verified": "2026-12-18",
+      "id": "edinburgh-cs",
+      "uni": "University of Edinburgh",
+      "program": "MSc Computer Science",
+      "deadline": "2027-03-31",
+      "fee": "Проверить в портале MSc Computer Science",
+      "link": "https://study.ed.ac.uk/"
+    },
+    {
+      "region": "UK",
+      "country": "Великобритания",
+      "track": "AI / Data Science",
+      "degree": "MSc",
+      "priority": "P2",
+      "status": "Researching",
+      "deadlineKind": "official",
+      "deadlineTime": "",
+      "fund": "potential",
+      "funding": "Университетские и внешние стипендии; полное покрытие не подтверждено.",
+      "action": "Проверить требования трёхлетнего бакалавриата AITU, IELTS/MOI и funding; подготовить заявку.",
+      "risk": "Полное финансирование проживания не подтверждено; стипендии могут иметь более ранние дедлайны.",
+      "notes": "Указан общий срок для international applicants; проверить на странице MSc.",
+      "topics": [
+        "AI",
+        "ML",
+        "DS"
+      ],
+      "evidence": "Официальная страница программы; отдельные параметры требуют перепроверки",
+      "target": null,
+      "cover": {
+        "tuition": "partial",
+        "living": "no"
+      },
+      "emjm": false,
+      "verified": "2026-12-18",
+      "id": "southampton-ml",
+      "uni": "University of Southampton",
+      "program": "MSc Machine Learning",
+      "deadline": "2027-08-18",
+      "fee": "£0",
+      "link": "https://www.southampton.ac.uk/courses"
+    },
+    {
+      "region": "UK",
+      "country": "Великобритания",
+      "track": "AI / Data Science",
+      "degree": "MSc",
+      "priority": "P2",
+      "status": "Researching",
+      "deadlineKind": "unconfirmed",
+      "deadlineTime": "",
+      "fund": "potential",
+      "funding": "Университетские и внешние стипендии; полное покрытие не подтверждено.",
+      "action": "Уточнить конфликт дедлайнов 02.07 и 31.07 у admissions; подать раньше 02.07.",
+      "risk": "Полное финансирование проживания не подтверждено; стипендии могут иметь более ранние дедлайны.",
+      "notes": "В предыдущей проверке указан 31.07.2027 для программы, но также фигурировал общий срок 02.07.2027. Безопасно ориентироваться на 02.07.2027 до повторного подтверждения.",
+      "topics": [
+        "AI",
+        "ML",
+        "DS"
+      ],
+      "evidence": "Официальная страница программы; отдельные параметры требуют перепроверки",
+      "target": null,
+      "cover": {
+        "tuition": "partial",
+        "living": "no"
+      },
+      "emjm": false,
+      "verified": "2026-12-18",
+      "id": "birmingham-ai",
+      "uni": "University of Birmingham",
+      "program": "MSc Artificial Intelligence and Machine Learning",
+      "deadline": "2027-07-31",
+      "fee": "£0",
+      "link": "https://www.birmingham.ac.uk/study/postgraduate"
+    },
+    {
+      "region": "UK",
+      "country": "Великобритания",
+      "track": "AI / Data Science",
+      "degree": "MSc",
+      "priority": "P2",
+      "status": "Researching",
+      "deadlineKind": "official",
+      "deadlineTime": "",
+      "fund": "potential",
+      "funding": "Университетские и внешние стипендии; полное покрытие не подтверждено.",
+      "action": "Проверить требования трёхлетнего бакалавриата AITU, IELTS/MOI и funding; подготовить заявку.",
+      "risk": "Полное финансирование проживания не подтверждено; стипендии могут иметь более ранние дедлайны.",
+      "notes": "Подходящий профиль для выпускника CS. Дедлайн 09.08.2027 — проверить условия программы.",
+      "topics": [
+        "AI",
+        "ML",
+        "DS"
+      ],
+      "evidence": "Официальная страница программы; отдельные параметры требуют перепроверки",
+      "target": null,
+      "cover": {
+        "tuition": "partial",
+        "living": "no"
+      },
+      "emjm": false,
+      "verified": "2026-12-18",
+      "id": "nottingham-ai",
+      "uni": "University of Nottingham",
+      "program": "MSc Advanced Computer Science (Artificial Intelligence)",
+      "deadline": "2027-08-09",
+      "fee": "£0",
+      "link": "https://www.nottingham.ac.uk/pgstudy/"
+    },
+    {
+      "region": "UK",
+      "country": "Великобритания",
+      "track": "AI / Data Science",
+      "degree": "MSc",
+      "priority": "P2",
+      "status": "Researching",
+      "deadlineKind": "official",
+      "deadlineTime": "",
+      "fund": "potential",
+      "funding": "Университетские и внешние стипендии; полное покрытие не подтверждено.",
+      "action": "Проверить требования трёхлетнего бакалавриата AITU, IELTS/MOI и funding; подготовить заявку.",
+      "risk": "Полное финансирование проживания не подтверждено; стипендии могут иметь более ранние дедлайны.",
+      "notes": "Уточнить профиль MSc, fee и индивидуальный срок.",
+      "topics": [
+        "AI",
+        "ML",
+        "DS"
+      ],
+      "evidence": "Официальная страница программы; отдельные параметры требуют перепроверки",
+      "target": null,
+      "cover": {
+        "tuition": "partial",
+        "living": "no"
+      },
+      "emjm": false,
+      "verified": "2026-12-18",
+      "id": "nottingham-ds",
+      "uni": "University of Nottingham",
+      "program": "MSc Data Science",
+      "deadline": "2027-08-09",
+      "fee": "£0 (проверить по конкретному курсу)",
+      "link": "https://www.nottingham.ac.uk/pgstudy/"
+    },
+    {
+      "region": "UK",
+      "country": "Великобритания",
+      "track": "AI / Data Science",
+      "degree": "MSc",
+      "priority": "P2",
+      "status": "Researching",
+      "deadlineKind": "unconfirmed",
+      "deadlineTime": "",
+      "fund": "potential",
+      "funding": "Университетские и внешние стипендии; полное покрытие не подтверждено.",
+      "action": "Проверить требования трёхлетнего бакалавриата AITU, IELTS/MOI и funding; подготовить заявку.",
+      "risk": "Полное финансирование проживания не подтверждено; стипендии могут иметь более ранние дедлайны.",
+      "notes": "Общий дедлайн 30.07.2027; по данной программе fee и срок требуют подтверждения.",
+      "topics": [
+        "AI",
+        "ML",
+        "DS"
+      ],
+      "evidence": "Официальная страница программы; отдельные параметры требуют перепроверки",
+      "target": null,
+      "cover": {
+        "tuition": "partial",
+        "living": "no"
+      },
+      "emjm": false,
+      "verified": "2026-12-18",
+      "id": "leeds-ai",
+      "uni": "University of Leeds",
+      "program": "MSc Advanced Computer Science (Artificial Intelligence)",
+      "deadline": "2027-07-30",
+      "fee": "Не подтверждено",
+      "link": "https://courses.leeds.ac.uk/"
+    },
+    {
+      "region": "Europe",
+      "country": "Германия",
+      "track": "Artificial Intelligence",
+      "degree": "MSc",
+      "priority": "P1",
+      "status": "Researching",
+      "deadlineKind": "official",
+      "deadlineTime": "",
+      "fund": "potential",
+      "funding": "Государственное бесплатное обучение; на проживание нужна отдельная стипендия/средства",
+      "action": "Проверить требования трёхлетнего бакалавриата AITU, IELTS/MOI и funding; подготовить заявку.",
+      "risk": "Полное финансирование проживания не подтверждено; стипендии могут иметь более ранние дедлайны.",
+      "notes": "Для non-EEA Winter Semester 2027/28: подача 01.04–01.05.2027. Второй раунд не считать доступным по умолчанию. Проверить признание трёхлетнего AITU.",
+      "topics": [
+        "AI",
+        "ML",
+        "DS"
+      ],
+      "evidence": "Официальная страница программы; отдельные параметры требуют перепроверки",
+      "target": null,
+      "cover": {
+        "tuition": "yes",
+        "living": "no"
+      },
+      "emjm": false,
+      "verified": "2026-12-18",
+      "id": "bonn-ai",
+      "uni": "University of Bonn",
+      "program": "MSc Artificial Intelligence",
+      "deadline": "2027-05-01",
+      "fee": "€0 tuition; семестровый взнос; application fee проверить",
+      "link": "https://www.informatik.uni-bonn.de/en/studies/master"
+    },
+    {
+      "region": "Europe",
+      "country": "Германия",
+      "track": "Computer Science",
+      "degree": "MSc",
+      "priority": "P1",
+      "status": "Researching",
+      "deadlineKind": "official",
+      "deadlineTime": "",
+      "fund": "potential",
+      "funding": "Государственное бесплатное обучение; стипендия проживания отдельно",
+      "action": "Проверить требования трёхлетнего бакалавриата AITU, IELTS/MOI и funding; подготовить заявку.",
+      "risk": "Полное финансирование проживания не подтверждено; стипендии могут иметь более ранние дедлайны.",
+      "notes": "Для non-EEA Winter Semester 2027/28 дедлайн 01.05.2027.",
+      "topics": [
+        "AI",
+        "ML",
+        "DS"
+      ],
+      "evidence": "Официальная страница программы; отдельные параметры требуют перепроверки",
+      "target": null,
+      "cover": {
+        "tuition": "yes",
+        "living": "no"
+      },
+      "emjm": false,
+      "verified": "2026-12-18",
+      "id": "bonn-cs",
+      "uni": "University of Bonn",
+      "program": "MSc Computer Science",
+      "deadline": "2027-05-01",
+      "fee": "€0 tuition; семестровый взнос; application fee проверить",
+      "link": "https://www.informatik.uni-bonn.de/en/studies/master"
+    },
+    {
+      "region": "Europe",
+      "country": "Франция",
+      "track": "AI / Data Science",
+      "degree": "MSc",
+      "priority": "P1",
+      "status": "Researching",
+      "deadlineKind": "conditional",
+      "deadlineTime": "",
+      "fund": "potential",
+      "funding": "Paris-Saclay International Master's Scholarship — отдельный конкурс; покрытие не гарантировано.",
+      "action": "Проверить требования трёхлетнего бакалавриата AITU, IELTS/MOI и funding; подготовить заявку.",
+      "risk": "Полное финансирование проживания не подтверждено; стипендии могут иметь более ранние дедлайны.",
+      "notes": "MonMaster 08.02–23.03.2027; для граждан Казахстана отдельно проверить применимый портал и eligibility. Scholarship deadlines отдельно.",
+      "topics": [
+        "AI",
+        "ML",
+        "DS"
+      ],
+      "evidence": "Официальная страница программы; отдельные параметры требуют перепроверки",
+      "target": null,
+      "cover": {
+        "tuition": "partial",
+        "living": "no"
+      },
+      "emjm": false,
+      "verified": "2026-12-18",
+      "id": "paris-saclay-dkai",
+      "uni": "Université Paris-Saclay",
+      "program": "M1 Data, Knowledge and Hybrid AI (DKAI)",
+      "deadline": "2027-03-23",
+      "fee": "Портал MonMaster — проверить сбор для маршрута кандидата",
+      "link": "https://www.universite-paris-saclay.fr/en/education/master/computer-science"
+    },
+    {
+      "region": "Europe",
+      "country": "Франция",
+      "track": "AI / Mathematics",
+      "degree": "MSc",
+      "priority": "P2",
+      "status": "Researching",
+      "deadlineKind": "conditional",
+      "deadlineTime": "",
+      "fund": "potential",
+      "funding": "International Master's Scholarship — конкурс, не гарантирована.",
+      "action": "Проверить требования трёхлетнего бакалавриата AITU, IELTS/MOI и funding; подготовить заявку.",
+      "risk": "Полное финансирование проживания не подтверждено; стипендии могут иметь более ранние дедлайны.",
+      "notes": "Даты MonMaster 08.02–23.03.2027; маршрут подачи иностранного кандидата может отличаться.",
+      "topics": [
+        "AI",
+        "ML",
+        "DS"
+      ],
+      "evidence": "Официальная страница программы; отдельные параметры требуют перепроверки",
+      "target": null,
+      "cover": {
+        "tuition": "partial",
+        "living": "no"
+      },
+      "emjm": false,
+      "verified": "2026-12-18",
+      "id": "paris-saclay-math-ai",
+      "uni": "Université Paris-Saclay",
+      "program": "M1 Mathematics and Artificial Intelligence",
+      "deadline": "2027-03-23",
+      "fee": "Проверить маршрут подачи",
+      "link": "https://www.universite-paris-saclay.fr/en/education"
     }
   ],
   "profile": {},
@@ -2386,6 +2794,126 @@
       "confidence": "verify",
       "app": "georgetown-dsa-bolashak-2027",
       "note": "Fee waiver через Admissions Event; приоритетный срок 15.01 уточнить."
+    },
+    {
+      "id": "c-qmul27",
+      "date": "2027-09-01",
+      "title": "Queen Mary — MSc AI / Data Science",
+      "type": "deadline",
+      "confidence": "official",
+      "time": "",
+      "app": "qmul",
+      "note": "Общий срок, гранты раньше."
+    },
+    {
+      "id": "c-edinburgh-r1",
+      "date": "2027-03-31",
+      "title": "Edinburgh — School of Informatics Round 1",
+      "type": "deadline",
+      "confidence": "official",
+      "time": "",
+      "app": "edinburgh",
+      "note": "AI, Data Science, Computer Science."
+    },
+    {
+      "id": "c-edinburgh-r2",
+      "date": "2027-05-31",
+      "title": "Edinburgh — School of Informatics Round 2",
+      "type": "deadline",
+      "confidence": "official",
+      "time": "",
+      "app": "edinburgh",
+      "note": "Второй раунд, не первый."
+    },
+    {
+      "id": "c-liverpool27",
+      "date": "2027-08-23",
+      "title": "Liverpool — Advanced Data Science & AI",
+      "type": "deadline",
+      "confidence": "official",
+      "time": "",
+      "app": "liverpool",
+      "note": "Подача £0."
+    },
+    {
+      "id": "c-southampton27",
+      "date": "2027-08-18",
+      "title": "Southampton — AI / Machine Learning",
+      "type": "deadline",
+      "confidence": "official",
+      "time": "",
+      "app": "southampton",
+      "note": "Подача £0."
+    },
+    {
+      "id": "c-birmingham27",
+      "date": "2027-07-02",
+      "title": "Birmingham — безопасный ориентир подачи",
+      "type": "deadline",
+      "confidence": "estimate",
+      "time": "",
+      "app": "birmingham-ai",
+      "note": "Есть расхождение с датой 31.07; проверить, желательно подать до 02.07."
+    },
+    {
+      "id": "c-nottingham27",
+      "date": "2027-08-09",
+      "title": "Nottingham — AI / Data Science",
+      "type": "deadline",
+      "confidence": "official",
+      "time": "",
+      "app": "nottingham-ai",
+      "note": "Подача £0; проверить персональный курс."
+    },
+    {
+      "id": "c-leeds27",
+      "date": "2027-07-30",
+      "title": "Leeds — Advanced CS (AI)",
+      "type": "deadline",
+      "confidence": "estimate",
+      "time": "",
+      "app": "leeds-ai",
+      "note": "Общий срок; сбор и точный дедлайн не подтверждены."
+    },
+    {
+      "id": "c-bonn-open27",
+      "date": "2027-04-01",
+      "title": "Bonn — открытие приёма non-EEA",
+      "type": "opening",
+      "confidence": "official",
+      "time": "",
+      "app": "bonn-ai",
+      "note": "Winter 2027/28."
+    },
+    {
+      "id": "c-bonn27",
+      "date": "2027-05-01",
+      "title": "Bonn — MSc AI / CS non-EEA deadline",
+      "type": "deadline",
+      "confidence": "official",
+      "time": "",
+      "app": "bonn-ai",
+      "note": "Крайний срок для граждан Казахстана."
+    },
+    {
+      "id": "c-saclay-open27",
+      "date": "2027-02-08",
+      "title": "Paris-Saclay — старт MonMaster",
+      "type": "opening",
+      "confidence": "conditional",
+      "time": "",
+      "app": "paris-saclay-dkai",
+      "note": "Проверить применимость MonMaster для граждан Казахстана."
+    },
+    {
+      "id": "c-saclay27",
+      "date": "2027-03-23",
+      "title": "Paris-Saclay — DKAI / Math AI MonMaster",
+      "type": "deadline",
+      "confidence": "conditional",
+      "time": "",
+      "app": "paris-saclay-dkai",
+      "note": "Может отличаться для подачи через INCEPTION."
     }
   ],
   "tasks": [
@@ -5248,8 +5776,8 @@
     "bolashakSheetLastEdited": "2026-11-09",
     "sourceProfileMismatch": true,
     "verifiedEitDate": "2026-11-13",
-    "dashboardRelease": "v18",
-    "dataVerified": "2026-11-28",
+    "dashboardRelease": "v19",
+    "dataVerified": "2026-12-18",
     "note": "Корея KAIST/GIST/Seoul Tech Scholarship/GKS в резерве (P3/Hold); не поднимать без запроса. Активные дедлайны и задачи для отложенных скрываются.",
     "lastVerified": "2026-12-18"
   },
