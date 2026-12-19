@@ -1253,24 +1253,24 @@
       "track": "AI / Data Science",
       "degree": "MSc",
       "priority": "P2",
-      "status": "Researching",
+      "status": "Submitted",
       "deadline": null,
-      "deadlineKind": "unconfirmed",
+      "deadlineKind": "completed",
       "deadlineTime": "",
       "fee": "£0 — подтвердить для MSc Artificial Intelligence в портале",
       "fund": "potential",
       "funding": "£7 000 regional award не включает Казахстан; искать внешнее финансирование.",
       "link": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/artificial-intelligence-msc",
-      "action": "Подать на MSc Artificial Intelligence бесплатно, запросить официальный deadline для international applicants, проверить scholarship.",
+      "action": "Заявка MSc Artificial Intelligence на September 2027 отправлена 19.12.2026 (со слов заявителя). Сохранить application ID/receipt, проверять почту и портал Sheffield, ждать решения и запросов дополнительных документов.",
       "risk": "2:1 = GPA 3.0/4.0; обычно бакалавриат 4–6 лет. Дедлайн общий для визовых заявителей.",
-      "notes": "September 2027 intake открыт. Точный deadline MSc AI на 2027 не опубликован/не подтверждён; не переносить общие сроки предыдущего цикла.",
+      "notes": "September 2027 intake открыт. Точный deadline MSc AI на 2027 не опубликован/не подтверждён; не переносить общие сроки предыдущего цикла. | 19.12.2026: пользователь подтвердил отправку заявки на MSc Artificial Intelligence. Supporting Statement и исследовательские материалы загружены.",
       "topics": [
         "AI",
         "ML",
         "DS"
       ],
       "evidence": "Официальные страницы университета",
-      "target": null,
+      "target": "2026-12-19",
       "english": {
         "ielts": 6.5,
         "minBand": 6,
@@ -1283,7 +1283,7 @@
         "living": "no"
       },
       "emjm": false,
-      "verified": "2026-12-18",
+      "verified": "2026-12-19",
       "paused": false
     },
     {
@@ -2243,6 +2243,48 @@
       "deadline": "2027-03-23",
       "fee": "Проверить маршрут подачи",
       "link": "https://www.universite-paris-saclay.fr/en/education"
+    },
+    {
+      "id": "sheffield-ds",
+      "uni": "University of Sheffield",
+      "program": "MSc Data Science",
+      "region": "UK",
+      "country": "Великобритания",
+      "track": "Data Science",
+      "degree": "MSc",
+      "priority": "P2",
+      "status": "Submitted",
+      "deadline": null,
+      "deadlineKind": "completed",
+      "deadlineTime": "",
+      "fee": "£0 — подтвердить для MSc Artificial Intelligence в портале",
+      "fund": "potential",
+      "funding": "£7 000 regional award не включает Казахстан; искать внешнее финансирование.",
+      "link": "https://www.sheffield.ac.uk/postgraduate/taught",
+      "action": "Заявка MSc Data Science отправлена 19.12.2026 (со слов заявителя). Сохранить подтверждение подачи и application ID, следить за решением и запросами Sheffield.",
+      "risk": "Финансирование полного tuition и проживания не подтверждено; проверить scholarship opportunities. Проверить совместимость 3-летнего BSc.",
+      "notes": "19.12.2026: пользователь подтвердил отправку второй заявки — MSc Data Science, School of Information, Journalism and Communication, September 2027. Загружены отдельный Supporting Statement, статья CASJ, подтверждение принятия и рекомендации.",
+      "topics": [
+        "AI",
+        "ML",
+        "DS"
+      ],
+      "evidence": "Официальные страницы университета",
+      "target": "2026-12-19",
+      "english": {
+        "ielts": 6.5,
+        "minBand": 6,
+        "moi": null,
+        "note": "",
+        "src": "official"
+      },
+      "cover": {
+        "tuition": "partial",
+        "living": "no"
+      },
+      "emjm": false,
+      "verified": "2026-12-19",
+      "paused": false
     }
   ],
   "profile": {},
@@ -2917,16 +2959,6 @@
       "note": "Может отличаться для подачи через INCEPTION."
     },
     {
-      "id": "c-sheffield-ai-verify-2027",
-      "date": "2027-01-15",
-      "title": "Sheffield — выяснить точный дедлайн MSc AI",
-      "type": "task",
-      "confidence": "verify",
-      "app": "sheffield",
-      "time": "",
-      "note": "Это дата личной задачи, НЕ deadline университета. 2027 course открыт, точный срок не подтверждён."
-    },
-    {
       "id": "c-nyu-priority-2027",
       "date": "2026-12-01",
       "title": "NYU Tandon — MS CS priority consideration",
@@ -2935,6 +2967,26 @@
       "app": "nyu-tandon-mscs-bolashak-2027",
       "time": "",
       "note": "Priority deadline 01.12.2026 прошёл; general 15.02.2027."
+    },
+    {
+      "id": "c-sheffield-ai-submitted-2026",
+      "date": "2026-12-19",
+      "title": "Sheffield — MSc Artificial Intelligence отправлена",
+      "type": "milestone",
+      "confidence": "user",
+      "time": "",
+      "app": "sheffield",
+      "note": "Подача подтверждена пользователем 19.12.2026, не письмом университета."
+    },
+    {
+      "id": "c-sheffield-ds-submitted-2026",
+      "date": "2026-12-19",
+      "title": "Sheffield — MSc Data Science отправлена",
+      "type": "milestone",
+      "confidence": "user",
+      "time": "",
+      "app": "sheffield-ds",
+      "note": "Подача подтверждена пользователем 19.12.2026, не письмом университета."
     }
   ],
   "tasks": [
@@ -5797,10 +5849,10 @@
     "bolashakSheetLastEdited": "2026-11-09",
     "sourceProfileMismatch": true,
     "verifiedEitDate": "2026-11-13",
-    "dashboardRelease": "v20",
+    "dashboardRelease": "v21",
     "dataVerified": "2026-12-18",
     "note": "Корея KAIST/GIST/Seoul Tech Scholarship/GKS в резерве (P3/Hold); не поднимать без запроса. Активные дедлайны и задачи для отложенных скрываются.",
-    "lastVerified": "2026-12-18"
+    "lastVerified": "2026-12-19"
   },
   "erasmus": [
     {
